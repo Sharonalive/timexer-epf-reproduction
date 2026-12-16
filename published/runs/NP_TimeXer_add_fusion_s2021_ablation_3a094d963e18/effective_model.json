@@ -1,0 +1,21 @@
+{
+  "parameter_count": 4935704,
+  "numeric_inputs": 3,
+  "time_features": [
+    "HourOfDay",
+    "DayOfWeek",
+    "DayOfMonth",
+    "DayOfYear"
+  ],
+  "decoder_inputs": "None; encoder-only",
+  "output_selection": "last 24 steps, last channel",
+  "source_model": "TimeXer",
+  "patch_len": 24,
+  "stride": 24,
+  "target_patches": 7,
+  "global_tokens": 1,
+  "external_bank_tokens": 6,
+  "external_bank": "2 numeric history + 4 historical time feature tokens",
+  "use_norm": 1,
+  "initialization_sha256": "2aaa2cdbe6a9040ee9eb51227bf83fdb6fa41131871f36ae99029f9f1319b0e5"
+}

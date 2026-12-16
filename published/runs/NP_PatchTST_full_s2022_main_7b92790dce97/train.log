@@ -1,0 +1,32 @@
+START NP_PatchTST_full_s2022_main_7b92790dce97 windows 36500 params 463384
+epoch 1 batch 1000 / 2282 seconds 8.1
+epoch 1 batch 2000 / 2282 seconds 16.8
+{"epoch": 1, "train_mse": 0.18936034519541753, "val_mse": 0.06375568958005312, "lr": 0.0001, "epoch_wall_s": 20.303904000000003, "best_epoch": 1}
+epoch 2 batch 1000 / 2282 seconds 9.3
+epoch 2 batch 2000 / 2282 seconds 18.5
+{"epoch": 2, "train_mse": 0.15715534204407913, "val_mse": 0.06384063104534755, "lr": 0.0001, "epoch_wall_s": 21.9402416, "best_epoch": 1}
+epoch 3 batch 1000 / 2282 seconds 7.9
+epoch 3 batch 2000 / 2282 seconds 15.8
+{"epoch": 3, "train_mse": 0.13904797558180274, "val_mse": 0.05853112872622726, "lr": 5e-05, "epoch_wall_s": 18.9917006, "best_epoch": 3}
+epoch 4 batch 1000 / 2282 seconds 7.9
+epoch 4 batch 2000 / 2282 seconds 16.8
+{"epoch": 4, "train_mse": 0.13144677785079772, "val_mse": 0.05708098977777438, "lr": 2.5e-05, "epoch_wall_s": 20.46986600000001, "best_epoch": 4}
+epoch 5 batch 1000 / 2282 seconds 9.3
+epoch 5 batch 2000 / 2282 seconds 19.0
+{"epoch": 5, "train_mse": 0.12728363868390044, "val_mse": 0.05654030732852649, "lr": 1.25e-05, "epoch_wall_s": 22.176335800000004, "best_epoch": 5}
+epoch 6 batch 1000 / 2282 seconds 8.1
+epoch 6 batch 2000 / 2282 seconds 16.2
+{"epoch": 6, "train_mse": 0.12626748982847552, "val_mse": 0.055893327993500774, "lr": 6.25e-06, "epoch_wall_s": 19.389092399999996, "best_epoch": 6}
+epoch 7 batch 1000 / 2282 seconds 7.9
+epoch 7 batch 2000 / 2282 seconds 15.8
+{"epoch": 7, "train_mse": 0.12364588024395785, "val_mse": 0.05583021454936916, "lr": 3.125e-06, "epoch_wall_s": 18.974938899999984, "best_epoch": 7}
+epoch 8 batch 1000 / 2282 seconds 7.9
+epoch 8 batch 2000 / 2282 seconds 15.8
+{"epoch": 8, "train_mse": 0.12241542373577209, "val_mse": 0.05597648533611332, "lr": 1.5625e-06, "epoch_wall_s": 18.944762999999995, "best_epoch": 7}
+epoch 9 batch 1000 / 2282 seconds 8.0
+epoch 9 batch 2000 / 2282 seconds 15.9
+{"epoch": 9, "train_mse": 0.12214436353518539, "val_mse": 0.055784053283656765, "lr": 7.8125e-07, "epoch_wall_s": 19.064965099999995, "best_epoch": 9}
+epoch 10 batch 1000 / 2282 seconds 7.9
+epoch 10 batch 2000 / 2282 seconds 16.1
+{"epoch": 10, "train_mse": 0.12276455028171408, "val_mse": 0.055670620638517694, "lr": 3.90625e-07, "epoch_wall_s": 19.302399199999996, "best_epoch": 10}
+VERIFIED_SUCCESS {"run_id": "NP_PatchTST_full_s2022_main_7b92790dce97", "dataset": "NP", "model": "PatchTST", "variant": "full", "suite": "main", "seed": 2022, "profile": "original", "status": "success", "config_sha256": "7b92790dce97e6e52ccf9012e958eb89ded19554b4e92e5f2341fb84e77ad831", "mse": 0.2783400202712896, "mae": 0.29507886999635957, "best_epoch": 10, "best_val_mse": 0.055670620638517694, "epochs_completed": 10, "train_wall_s": 199.7513107, "test_wall_s": 1.8338916000000154, "inference_seconds_per_sample": 0.0001753242447418753, "timing": "3 warmup batches; synchronized; includes dataloader and host transfer, excludes loading/plotting", "peak_allocated_bytes": 100063232, "peak_reserved_bytes": 111149056, "parameter_count": 463384, "initialization_sha256": "0005a6bc598993f5e66722f41437842edb3da7cd76b50cc9d0e52ffed5a5d7a9", "actual_batch": 16, "effective_batch": 16, "amp": false, "device": "NVIDIA GeForce RTX 3060 Laptop GPU", "test_samples": 10460, "error": "", "finished_at": "2026-11-28T01:59:14.172907+08:00"}
