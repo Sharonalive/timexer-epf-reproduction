@@ -1,0 +1,18 @@
+{
+  "parameter_count": 463384,
+  "numeric_inputs": 3,
+  "time_features": [
+    "HourOfDay",
+    "DayOfWeek",
+    "DayOfMonth",
+    "DayOfYear"
+  ],
+  "decoder_inputs": "None; encoder-only",
+  "output_selection": "last 24 steps, last channel",
+  "source_model": "PatchTST",
+  "patch_len": 16,
+  "stride": 8,
+  "padding": "ReplicationPad1d((0, 8))",
+  "patches": 21,
+  "initialization_sha256": "4039321e61f8bdd2dca14e2f3f5f848ef0825217114ca9f58759886247123abd"
+}

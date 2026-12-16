@@ -1,0 +1,102 @@
+START DE_TimeXer_full_s2022_main_0e5a72d105be windows 36500 params 4402712
+epoch 1 batch 1000 / 9125 seconds 9.7
+epoch 1 batch 2000 / 9125 seconds 19.7
+epoch 1 batch 3000 / 9125 seconds 28.8
+epoch 1 batch 4000 / 9125 seconds 37.4
+epoch 1 batch 5000 / 9125 seconds 45.9
+epoch 1 batch 6000 / 9125 seconds 54.7
+epoch 1 batch 7000 / 9125 seconds 64.9
+epoch 1 batch 8000 / 9125 seconds 75.0
+epoch 1 batch 9000 / 9125 seconds 84.2
+{"epoch": 1, "train_mse": 0.43982941033497247, "val_mse": 0.1442150457582028, "lr": 0.0001, "epoch_wall_s": 88.5576034, "best_epoch": 1}
+epoch 2 batch 1000 / 9125 seconds 8.4
+epoch 2 batch 2000 / 9125 seconds 16.9
+epoch 2 batch 3000 / 9125 seconds 25.5
+epoch 2 batch 4000 / 9125 seconds 33.9
+epoch 2 batch 5000 / 9125 seconds 42.5
+epoch 2 batch 6000 / 9125 seconds 51.2
+epoch 2 batch 7000 / 9125 seconds 59.9
+epoch 2 batch 8000 / 9125 seconds 68.7
+epoch 2 batch 9000 / 9125 seconds 77.4
+{"epoch": 2, "train_mse": 0.37313937844438094, "val_mse": 0.14146177722452768, "lr": 0.0001, "epoch_wall_s": 81.984905, "best_epoch": 2}
+epoch 3 batch 1000 / 9125 seconds 8.6
+epoch 3 batch 2000 / 9125 seconds 17.1
+epoch 3 batch 3000 / 9125 seconds 25.6
+epoch 3 batch 4000 / 9125 seconds 34.2
+epoch 3 batch 5000 / 9125 seconds 42.8
+epoch 3 batch 6000 / 9125 seconds 51.2
+epoch 3 batch 7000 / 9125 seconds 59.7
+epoch 3 batch 8000 / 9125 seconds 69.2
+epoch 3 batch 9000 / 9125 seconds 79.0
+{"epoch": 3, "train_mse": 0.32797902341574836, "val_mse": 0.12948311697404888, "lr": 5e-05, "epoch_wall_s": 83.69760069999998, "best_epoch": 3}
+epoch 4 batch 1000 / 9125 seconds 9.6
+epoch 4 batch 2000 / 9125 seconds 18.0
+epoch 4 batch 3000 / 9125 seconds 26.5
+epoch 4 batch 4000 / 9125 seconds 35.0
+epoch 4 batch 5000 / 9125 seconds 44.4
+epoch 4 batch 6000 / 9125 seconds 54.7
+epoch 4 batch 7000 / 9125 seconds 64.7
+epoch 4 batch 8000 / 9125 seconds 73.5
+epoch 4 batch 9000 / 9125 seconds 81.9
+{"epoch": 4, "train_mse": 0.29655623774250894, "val_mse": 0.1268974318702683, "lr": 2.5e-05, "epoch_wall_s": 86.2374719, "best_epoch": 4}
+epoch 5 batch 1000 / 9125 seconds 8.6
+epoch 5 batch 2000 / 9125 seconds 17.2
+epoch 5 batch 3000 / 9125 seconds 25.7
+epoch 5 batch 4000 / 9125 seconds 34.2
+epoch 5 batch 5000 / 9125 seconds 42.8
+epoch 5 batch 6000 / 9125 seconds 51.3
+epoch 5 batch 7000 / 9125 seconds 59.8
+epoch 5 batch 8000 / 9125 seconds 68.3
+epoch 5 batch 9000 / 9125 seconds 77.0
+{"epoch": 5, "train_mse": 0.2816456253826618, "val_mse": 0.12233931827060421, "lr": 1.25e-05, "epoch_wall_s": 81.37709789999997, "best_epoch": 5}
+epoch 6 batch 1000 / 9125 seconds 8.8
+epoch 6 batch 2000 / 9125 seconds 17.5
+epoch 6 batch 3000 / 9125 seconds 26.1
+epoch 6 batch 4000 / 9125 seconds 34.8
+epoch 6 batch 5000 / 9125 seconds 43.5
+epoch 6 batch 6000 / 9125 seconds 52.4
+epoch 6 batch 7000 / 9125 seconds 62.5
+epoch 6 batch 8000 / 9125 seconds 72.5
+epoch 6 batch 9000 / 9125 seconds 82.1
+{"epoch": 6, "train_mse": 0.26997839622913977, "val_mse": 0.12270358192849602, "lr": 6.25e-06, "epoch_wall_s": 86.57498420000002, "best_epoch": 5}
+epoch 7 batch 1000 / 9125 seconds 8.7
+epoch 7 batch 2000 / 9125 seconds 17.3
+epoch 7 batch 3000 / 9125 seconds 26.4
+epoch 7 batch 4000 / 9125 seconds 36.5
+epoch 7 batch 5000 / 9125 seconds 46.4
+epoch 7 batch 6000 / 9125 seconds 55.9
+epoch 7 batch 7000 / 9125 seconds 64.4
+epoch 7 batch 8000 / 9125 seconds 73.0
+epoch 7 batch 9000 / 9125 seconds 81.4
+{"epoch": 7, "train_mse": 0.2654794235556093, "val_mse": 0.12210381647088628, "lr": 3.125e-06, "epoch_wall_s": 85.89213459999996, "best_epoch": 7}
+epoch 8 batch 1000 / 9125 seconds 8.6
+epoch 8 batch 2000 / 9125 seconds 17.2
+epoch 8 batch 3000 / 9125 seconds 25.8
+epoch 8 batch 4000 / 9125 seconds 34.3
+epoch 8 batch 5000 / 9125 seconds 42.9
+epoch 8 batch 6000 / 9125 seconds 51.5
+epoch 8 batch 7000 / 9125 seconds 60.2
+epoch 8 batch 8000 / 9125 seconds 68.9
+epoch 8 batch 9000 / 9125 seconds 77.5
+{"epoch": 8, "train_mse": 0.2670987701587481, "val_mse": 0.12200262482031918, "lr": 1.5625e-06, "epoch_wall_s": 81.95698880000009, "best_epoch": 8}
+epoch 9 batch 1000 / 9125 seconds 8.5
+epoch 9 batch 2000 / 9125 seconds 17.1
+epoch 9 batch 3000 / 9125 seconds 25.6
+epoch 9 batch 4000 / 9125 seconds 34.0
+epoch 9 batch 5000 / 9125 seconds 43.6
+epoch 9 batch 6000 / 9125 seconds 53.5
+epoch 9 batch 7000 / 9125 seconds 63.2
+epoch 9 batch 8000 / 9125 seconds 72.1
+epoch 9 batch 9000 / 9125 seconds 80.5
+{"epoch": 9, "train_mse": 0.262466518264519, "val_mse": 0.12200125572888122, "lr": 7.8125e-07, "epoch_wall_s": 84.98146180000003, "best_epoch": 9}
+epoch 10 batch 1000 / 9125 seconds 8.7
+epoch 10 batch 2000 / 9125 seconds 18.3
+epoch 10 batch 3000 / 9125 seconds 27.7
+epoch 10 batch 4000 / 9125 seconds 37.5
+epoch 10 batch 5000 / 9125 seconds 46.4
+epoch 10 batch 6000 / 9125 seconds 54.8
+epoch 10 batch 7000 / 9125 seconds 63.1
+epoch 10 batch 8000 / 9125 seconds 71.5
+epoch 10 batch 9000 / 9125 seconds 79.9
+{"epoch": 10, "train_mse": 0.26509425248715973, "val_mse": 0.12198560754888621, "lr": 3.90625e-07, "epoch_wall_s": 84.32319410000002, "best_epoch": 10}
+VERIFIED_SUCCESS {"run_id": "DE_TimeXer_full_s2022_main_0e5a72d105be", "dataset": "DE", "model": "TimeXer", "variant": "full", "suite": "main", "seed": 2022, "profile": "original", "status": "success", "config_sha256": "0e5a72d105bea2c7d756827a3aa0b4e610e1a30a2369fc620b8c71f77c74374b", "mse": 0.45316393893718576, "mae": 0.4165887477858802, "best_epoch": 10, "best_val_mse": 0.12198560754888621, "epochs_completed": 10, "train_wall_s": 846.3942934, "test_wall_s": 6.842660100000103, "inference_seconds_per_sample": 0.0006541740057361475, "timing": "3 warmup batches; synchronized; includes dataloader and host transfer, excludes loading/plotting", "peak_allocated_bytes": 183017984, "peak_reserved_bytes": 207618048, "parameter_count": 4402712, "initialization_sha256": "62dddfdb61853b77e3f81800166d2bcd76be0d7a2c0e06e2df7b16d70b0791d3", "actual_batch": 4, "effective_batch": 4, "amp": false, "device": "NVIDIA GeForce RTX 3060 Laptop GPU", "test_samples": 10460, "error": "", "finished_at": "2026-11-28T03:38:24.879241+08:00"}

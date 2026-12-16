@@ -1,0 +1,32 @@
+START DE_iTransformer_full_s2021_main_fa2ce6b60bfa windows 36500 params 421528
+epoch 1 batch 1000 / 2282 seconds 8.3
+epoch 1 batch 2000 / 2282 seconds 17.3
+{"epoch": 1, "train_mse": 0.37974927843433537, "val_mse": 0.13621154764302532, "lr": 0.0001, "epoch_wall_s": 20.8782672, "best_epoch": 1}
+epoch 2 batch 1000 / 2282 seconds 8.9
+epoch 2 batch 2000 / 2282 seconds 18.0
+{"epoch": 2, "train_mse": 0.29646055920156716, "val_mse": 0.12844567225757134, "lr": 0.0001, "epoch_wall_s": 21.4433883, "best_epoch": 2}
+epoch 3 batch 1000 / 2282 seconds 9.1
+epoch 3 batch 2000 / 2282 seconds 18.0
+{"epoch": 3, "train_mse": 0.27014599642851583, "val_mse": 0.12447564086564701, "lr": 5e-05, "epoch_wall_s": 21.369846099999997, "best_epoch": 3}
+epoch 4 batch 1000 / 2282 seconds 8.6
+epoch 4 batch 2000 / 2282 seconds 16.5
+{"epoch": 4, "train_mse": 0.25660177797650635, "val_mse": 0.12483195466620131, "lr": 2.5e-05, "epoch_wall_s": 19.66848200000001, "best_epoch": 3}
+epoch 5 batch 1000 / 2282 seconds 8.0
+epoch 5 batch 2000 / 2282 seconds 16.3
+{"epoch": 5, "train_mse": 0.25083597757065135, "val_mse": 0.1233328367646962, "lr": 1.25e-05, "epoch_wall_s": 19.6776615, "best_epoch": 5}
+epoch 6 batch 1000 / 2282 seconds 8.3
+epoch 6 batch 2000 / 2282 seconds 16.6
+{"epoch": 6, "train_mse": 0.24772909375902724, "val_mse": 0.12355388166748006, "lr": 6.25e-06, "epoch_wall_s": 19.7564847, "best_epoch": 5}
+epoch 7 batch 1000 / 2282 seconds 8.7
+epoch 7 batch 2000 / 2282 seconds 17.3
+{"epoch": 7, "train_mse": 0.24690388222099985, "val_mse": 0.12317212548944236, "lr": 3.125e-06, "epoch_wall_s": 20.3786197, "best_epoch": 7}
+epoch 8 batch 1000 / 2282 seconds 8.1
+epoch 8 batch 2000 / 2282 seconds 16.3
+{"epoch": 8, "train_mse": 0.24602049569724357, "val_mse": 0.12299572966611122, "lr": 1.5625e-06, "epoch_wall_s": 19.44109309999999, "best_epoch": 8}
+epoch 9 batch 1000 / 2282 seconds 8.3
+epoch 9 batch 2000 / 2282 seconds 16.3
+{"epoch": 9, "train_mse": 0.24538373268140506, "val_mse": 0.12302207864928821, "lr": 7.8125e-07, "epoch_wall_s": 19.4050187, "best_epoch": 8}
+epoch 10 batch 1000 / 2282 seconds 7.9
+epoch 10 batch 2000 / 2282 seconds 17.4
+{"epoch": 10, "train_mse": 0.24486495871413244, "val_mse": 0.12298996897312224, "lr": 3.90625e-07, "epoch_wall_s": 20.908432799999986, "best_epoch": 10}
+VERIFIED_SUCCESS {"run_id": "DE_iTransformer_full_s2021_main_fa2ce6b60bfa", "dataset": "DE", "model": "iTransformer", "variant": "full", "suite": "main", "seed": 2021, "profile": "original", "status": "success", "config_sha256": "fa2ce6b60bfab16ccc65926b6665615b32b02800d92095e034da1979282c3e43", "mse": 0.4586732244350219, "mae": 0.43245654490239244, "best_epoch": 10, "best_val_mse": 0.12298996897312224, "epochs_completed": 10, "train_wall_s": 203.1118078, "test_wall_s": 1.8466015999999854, "inference_seconds_per_sample": 0.0001765393499043963, "timing": "3 warmup batches; synchronized; includes dataloader and host transfer, excludes loading/plotting", "peak_allocated_bytes": 77235712, "peak_reserved_bytes": 79691776, "parameter_count": 421528, "initialization_sha256": "2ba269a7126bb91511923f04130bbc047eb2eb6fc223e795c8a7d8df302e620b", "actual_batch": 16, "effective_batch": 16, "amp": false, "device": "NVIDIA GeForce RTX 3060 Laptop GPU", "test_samples": 10460, "error": "", "finished_at": "2026-11-28T01:32:17.612424+08:00"}
