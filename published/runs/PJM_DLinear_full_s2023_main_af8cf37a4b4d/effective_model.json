@@ -1,0 +1,16 @@
+{
+  "parameter_count": 8112,
+  "numeric_inputs": 3,
+  "time_features": [
+    "HourOfDay",
+    "DayOfWeek",
+    "DayOfMonth",
+    "DayOfYear"
+  ],
+  "decoder_inputs": "None; encoder-only",
+  "output_selection": "last 24 steps, last channel",
+  "source_model": "DLinear",
+  "individual": false,
+  "moving_avg": 25,
+  "initialization_sha256": "b62f760a376af03542a1257839d4439c324712b4bf8354aa5eb9aada9b334965"
+}
