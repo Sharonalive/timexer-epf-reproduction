@@ -1,0 +1,14 @@
+{
+  "parameter_count": 421528,
+  "numeric_inputs": 3,
+  "time_features": [
+    "HourOfDay",
+    "DayOfWeek",
+    "DayOfMonth",
+    "DayOfYear"
+  ],
+  "decoder_inputs": "None; encoder-only",
+  "output_selection": "last 24 steps, last channel",
+  "source_model": "iTransformer",
+  "initialization_sha256": "abb6c34ea673d0ae21f1deed3f82c63f4554e0cf24d5ac3848e5db935c57b0a7"
+}

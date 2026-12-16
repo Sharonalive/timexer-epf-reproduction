@@ -1,0 +1,32 @@
+START BE_TimeXer_random_exogenous_s2022_ablation_dc404fe54158 windows 36500 params 5457944
+epoch 1 batch 1000 / 2282 seconds 13.2
+epoch 1 batch 2000 / 2282 seconds 28.2
+{"epoch": 1, "train_mse": 0.8169899542021425, "val_mse": 1.0223405796010043, "lr": 0.0001, "epoch_wall_s": 34.3406777, "best_epoch": 1}
+epoch 2 batch 1000 / 2282 seconds 15.3
+epoch 2 batch 2000 / 2282 seconds 28.0
+{"epoch": 2, "train_mse": 0.6961896181645458, "val_mse": 0.9922149982906076, "lr": 0.0001, "epoch_wall_s": 32.904849899999995, "best_epoch": 2}
+epoch 3 batch 1000 / 2282 seconds 12.8
+epoch 3 batch 2000 / 2282 seconds 25.6
+{"epoch": 3, "train_mse": 0.6531038891583273, "val_mse": 0.9653931227363595, "lr": 5e-05, "epoch_wall_s": 30.4749264, "best_epoch": 3}
+epoch 4 batch 1000 / 2282 seconds 12.8
+epoch 4 batch 2000 / 2282 seconds 25.5
+{"epoch": 4, "train_mse": 0.6332108534876615, "val_mse": 0.9557445491348777, "lr": 2.5e-05, "epoch_wall_s": 30.47763520000001, "best_epoch": 4}
+epoch 5 batch 1000 / 2282 seconds 13.4
+epoch 5 batch 2000 / 2282 seconds 27.8
+{"epoch": 5, "train_mse": 0.6216258731557899, "val_mse": 0.9559524439077758, "lr": 1.25e-05, "epoch_wall_s": 33.08978479999999, "best_epoch": 4}
+epoch 6 batch 1000 / 2282 seconds 13.4
+epoch 6 batch 2000 / 2282 seconds 26.2
+{"epoch": 6, "train_mse": 0.6111362523673332, "val_mse": 0.9524966743919123, "lr": 6.25e-06, "epoch_wall_s": 31.11911170000002, "best_epoch": 6}
+epoch 7 batch 1000 / 2282 seconds 14.8
+epoch 7 batch 2000 / 2282 seconds 30.4
+{"epoch": 7, "train_mse": 0.6101361086989102, "val_mse": 0.9515095222092277, "lr": 3.125e-06, "epoch_wall_s": 35.9016872, "best_epoch": 7}
+epoch 8 batch 1000 / 2282 seconds 12.9
+epoch 8 batch 2000 / 2282 seconds 25.8
+{"epoch": 8, "train_mse": 0.6063779422648965, "val_mse": 0.9509630516437347, "lr": 1.5625e-06, "epoch_wall_s": 31.485812100000032, "best_epoch": 8}
+epoch 9 batch 1000 / 2282 seconds 15.1
+epoch 9 batch 2000 / 2282 seconds 30.1
+{"epoch": 9, "train_mse": 0.6038764937969103, "val_mse": 0.9500321773952348, "lr": 7.8125e-07, "epoch_wall_s": 34.98514749999998, "best_epoch": 9}
+epoch 10 batch 1000 / 2282 seconds 12.8
+epoch 10 batch 2000 / 2282 seconds 25.7
+{"epoch": 10, "train_mse": 0.6046745559205747, "val_mse": 0.9499543659743015, "lr": 3.90625e-07, "epoch_wall_s": 30.70408470000001, "best_epoch": 10}
+VERIFIED_SUCCESS {"run_id": "BE_TimeXer_random_exogenous_s2022_ablation_dc404fe54158", "dataset": "BE", "model": "TimeXer", "variant": "random_exogenous", "suite": "ablation", "seed": 2022, "profile": "original", "status": "success", "config_sha256": "dc404fe54158c7d646346bfdb924211678652f80f8bb4cb07962b8bcab08837c", "mse": 0.39511228461762155, "mae": 0.24938166366690348, "best_epoch": 10, "best_val_mse": 0.9499543659743015, "epochs_completed": 10, "train_wall_s": 326.4883669, "test_wall_s": 2.581863300000009, "inference_seconds_per_sample": 0.00024683205544933165, "timing": "3 warmup batches; synchronized; includes dataloader and host transfer, excludes loading/plotting", "peak_allocated_bytes": 208346624, "peak_reserved_bytes": 222298112, "parameter_count": 5457944, "initialization_sha256": "0c79b9066694ce841b89c468c627a508772a58b0afaa0ccac7a83df699ba9faa", "actual_batch": 16, "effective_batch": 16, "amp": false, "device": "NVIDIA GeForce RTX 3060 Laptop GPU", "test_samples": 10460, "error": "", "finished_at": "2026-11-28T08:38:16.195929+08:00"}

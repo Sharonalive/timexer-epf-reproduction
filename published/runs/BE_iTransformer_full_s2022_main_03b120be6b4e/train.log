@@ -1,0 +1,20 @@
+START BE_iTransformer_full_s2022_main_03b120be6b4e windows 36500 params 421528
+epoch 1 batch 1000 / 2282 seconds 8.0
+epoch 1 batch 2000 / 2282 seconds 15.9
+{"epoch": 1, "train_mse": 0.7937366773216692, "val_mse": 1.0384885356944231, "lr": 0.0001, "epoch_wall_s": 19.2678041, "best_epoch": 1}
+epoch 2 batch 1000 / 2282 seconds 9.6
+epoch 2 batch 2000 / 2282 seconds 19.1
+{"epoch": 2, "train_mse": 0.6966391314439577, "val_mse": 1.0457264281098124, "lr": 0.0001, "epoch_wall_s": 23.0605846, "best_epoch": 1}
+epoch 3 batch 1000 / 2282 seconds 8.7
+epoch 3 batch 2000 / 2282 seconds 16.3
+{"epoch": 3, "train_mse": 0.6624669283122232, "val_mse": 1.034188574207303, "lr": 5e-05, "epoch_wall_s": 19.3303802, "best_epoch": 3}
+epoch 4 batch 1000 / 2282 seconds 7.6
+epoch 4 batch 2000 / 2282 seconds 15.2
+{"epoch": 4, "train_mse": 0.6450808375763567, "val_mse": 1.047230413860875, "lr": 2.5e-05, "epoch_wall_s": 18.145403299999998, "best_epoch": 3}
+epoch 5 batch 1000 / 2282 seconds 7.6
+epoch 5 batch 2000 / 2282 seconds 15.1
+{"epoch": 5, "train_mse": 0.6370609837582667, "val_mse": 1.03528009548961, "lr": 1.25e-05, "epoch_wall_s": 18.177443600000004, "best_epoch": 3}
+epoch 6 batch 1000 / 2282 seconds 7.6
+epoch 6 batch 2000 / 2282 seconds 15.2
+{"epoch": 6, "train_mse": 0.633341852010113, "val_mse": 1.037042731388697, "lr": 6.25e-06, "epoch_wall_s": 18.182896999999997, "best_epoch": 3}
+VERIFIED_SUCCESS {"run_id": "BE_iTransformer_full_s2022_main_03b120be6b4e", "dataset": "BE", "model": "iTransformer", "variant": "full", "suite": "main", "seed": 2022, "profile": "original", "status": "success", "config_sha256": "03b120be6b4e723a7eeba7edc27b5930506409d2f1303663c3256a858ee72fe1", "mse": 0.4155266970506065, "mae": 0.2811745264672603, "best_epoch": 3, "best_val_mse": 1.034188574207303, "epochs_completed": 6, "train_wall_s": 116.2641316, "test_wall_s": 1.7581457, "inference_seconds_per_sample": 0.00016808276290630975, "timing": "3 warmup batches; synchronized; includes dataloader and host transfer, excludes loading/plotting", "peak_allocated_bytes": 77235712, "peak_reserved_bytes": 79691776, "parameter_count": 421528, "initialization_sha256": "abb6c34ea673d0ae21f1deed3f82c63f4554e0cf24d5ac3848e5db935c57b0a7", "actual_batch": 16, "effective_batch": 16, "amp": false, "device": "NVIDIA GeForce RTX 3060 Laptop GPU", "test_samples": 10460, "error": "", "finished_at": "2026-11-28T02:50:43.394818+08:00"}

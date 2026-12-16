@@ -1,0 +1,20 @@
+START BE_TimeXer_zero_exogenous_s2023_ablation_859ac7d9f276 windows 36500 params 5457944
+epoch 1 batch 1000 / 2282 seconds 13.0
+epoch 1 batch 2000 / 2282 seconds 25.6
+{"epoch": 1, "train_mse": 0.8091357225065362, "val_mse": 0.9849721523151652, "lr": 0.0001, "epoch_wall_s": 30.506245, "best_epoch": 1}
+epoch 2 batch 1000 / 2282 seconds 12.7
+epoch 2 batch 2000 / 2282 seconds 25.4
+{"epoch": 2, "train_mse": 0.690833685078033, "val_mse": 0.990150032802489, "lr": 0.0001, "epoch_wall_s": 30.277450100000003, "best_epoch": 1}
+epoch 3 batch 1000 / 2282 seconds 12.7
+epoch 3 batch 2000 / 2282 seconds 25.3
+{"epoch": 3, "train_mse": 0.6513348026030684, "val_mse": 0.9144354112706575, "lr": 5e-05, "epoch_wall_s": 30.548973500000002, "best_epoch": 3}
+epoch 4 batch 1000 / 2282 seconds 14.4
+epoch 4 batch 2000 / 2282 seconds 28.6
+{"epoch": 4, "train_mse": 0.6325985336434351, "val_mse": 0.9281113374460525, "lr": 2.5e-05, "epoch_wall_s": 33.57074560000001, "best_epoch": 3}
+epoch 5 batch 1000 / 2282 seconds 12.9
+epoch 5 batch 2000 / 2282 seconds 26.2
+{"epoch": 5, "train_mse": 0.6249607069737291, "val_mse": 0.9459723724605802, "lr": 1.25e-05, "epoch_wall_s": 31.974606800000004, "best_epoch": 3}
+epoch 6 batch 1000 / 2282 seconds 15.5
+epoch 6 batch 2000 / 2282 seconds 29.2
+{"epoch": 6, "train_mse": 0.613358901131643, "val_mse": 0.9384626833092937, "lr": 6.25e-06, "epoch_wall_s": 34.17379219999998, "best_epoch": 3}
+VERIFIED_SUCCESS {"run_id": "BE_TimeXer_zero_exogenous_s2023_ablation_859ac7d9f276", "dataset": "BE", "model": "TimeXer", "variant": "zero_exogenous", "suite": "ablation", "seed": 2023, "profile": "original", "status": "success", "config_sha256": "859ac7d9f276e7a197f96a14b93e50139982d36be843fcd38b028bcf4f2f1b8b", "mse": 0.39130801136798427, "mae": 0.24993101251765548, "best_epoch": 3, "best_val_mse": 0.9144354112706575, "epochs_completed": 6, "train_wall_s": 191.65331569999998, "test_wall_s": 2.591588700000017, "inference_seconds_per_sample": 0.0002477618260038257, "timing": "3 warmup batches; synchronized; includes dataloader and host transfer, excludes loading/plotting", "peak_allocated_bytes": 208346624, "peak_reserved_bytes": 222298112, "parameter_count": 5457944, "initialization_sha256": "4471da112ee5802a785192de0782762dc558ff3f44d58c29f8b07c9170558c54", "actual_batch": 16, "effective_batch": 16, "amp": false, "device": "NVIDIA GeForce RTX 3060 Laptop GPU", "test_samples": 10460, "error": "", "finished_at": "2026-11-28T10:08:49.584824+08:00"}

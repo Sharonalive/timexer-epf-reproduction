@@ -1,0 +1,26 @@
+START BE_TimeXer_zero_exogenous_s2021_ablation_afa4cc3e340c windows 36500 params 5457944
+epoch 1 batch 1000 / 2282 seconds 14.0
+epoch 1 batch 2000 / 2282 seconds 28.3
+{"epoch": 1, "train_mse": 0.8236594778087041, "val_mse": 1.0044934462313002, "lr": 0.0001, "epoch_wall_s": 33.878612499999996, "best_epoch": 1}
+epoch 2 batch 1000 / 2282 seconds 15.2
+epoch 2 batch 2000 / 2282 seconds 28.8
+{"epoch": 2, "train_mse": 0.7013823237680409, "val_mse": 1.112955900025867, "lr": 0.0001, "epoch_wall_s": 33.9010637, "best_epoch": 1}
+epoch 3 batch 1000 / 2282 seconds 13.2
+epoch 3 batch 2000 / 2282 seconds 29.1
+{"epoch": 3, "train_mse": 0.6538262742308721, "val_mse": 0.9404004975251732, "lr": 5e-05, "epoch_wall_s": 35.28719269999999, "best_epoch": 3}
+epoch 4 batch 1000 / 2282 seconds 14.7
+epoch 4 batch 2000 / 2282 seconds 27.8
+{"epoch": 4, "train_mse": 0.6362306636833165, "val_mse": 0.9361088032019811, "lr": 2.5e-05, "epoch_wall_s": 32.83761200000001, "best_epoch": 4}
+epoch 5 batch 1000 / 2282 seconds 13.0
+epoch 5 batch 2000 / 2282 seconds 26.2
+{"epoch": 5, "train_mse": 0.6249490259853128, "val_mse": 0.9209602914097156, "lr": 1.25e-05, "epoch_wall_s": 31.1830664, "best_epoch": 5}
+epoch 6 batch 1000 / 2282 seconds 13.3
+epoch 6 batch 2000 / 2282 seconds 26.4
+{"epoch": 6, "train_mse": 0.61961412110394, "val_mse": 0.9301230854635028, "lr": 6.25e-06, "epoch_wall_s": 31.453744999999998, "best_epoch": 5}
+epoch 7 batch 1000 / 2282 seconds 13.4
+epoch 7 batch 2000 / 2282 seconds 27.1
+{"epoch": 7, "train_mse": 0.6168802804742773, "val_mse": 0.9259806109582978, "lr": 3.125e-06, "epoch_wall_s": 32.273424199999994, "best_epoch": 5}
+epoch 8 batch 1000 / 2282 seconds 13.4
+epoch 8 batch 2000 / 2282 seconds 26.8
+{"epoch": 8, "train_mse": 0.6127238493961831, "val_mse": 0.9246463339401692, "lr": 1.5625e-06, "epoch_wall_s": 32.063662100000016, "best_epoch": 5}
+VERIFIED_SUCCESS {"run_id": "BE_TimeXer_zero_exogenous_s2021_ablation_afa4cc3e340c", "dataset": "BE", "model": "TimeXer", "variant": "zero_exogenous", "suite": "ablation", "seed": 2021, "profile": "original", "status": "success", "config_sha256": "afa4cc3e340cd13bf07237c7bbae534649dc32c3d6bf7a089f1486445da457e3", "mse": 0.38910716044730054, "mae": 0.24329227028364642, "best_epoch": 5, "best_val_mse": 0.9209602914097156, "epochs_completed": 8, "train_wall_s": 263.67383440000003, "test_wall_s": 2.7863408999999706, "inference_seconds_per_sample": 0.00026638058317399334, "timing": "3 warmup batches; synchronized; includes dataloader and host transfer, excludes loading/plotting", "peak_allocated_bytes": 208346624, "peak_reserved_bytes": 222298112, "parameter_count": 5457944, "initialization_sha256": "7aa705a3587ef1f252f2c79aaa8b3aba051210b9b9d337ed86b80b8e27efef9f", "actual_batch": 16, "effective_batch": 16, "amp": false, "device": "NVIDIA GeForce RTX 3060 Laptop GPU", "test_samples": 10460, "error": "", "finished_at": "2026-11-28T06:56:09.313759+08:00"}

@@ -1,0 +1,12 @@
+{
+  "config.json": "cff9a5572a2f423ed2f04fdc94f7935d13adaa8c5738e911e4b67ec5005e3003",
+  "environment.json": "575b1c498fa6432f5a67c61c4a203301826da607aef203bde689c9fec14832f0",
+  "effective_model.json": "ef0ea6a6b5704fe007db27973ee7b3653a0c87cd7e28e676b33d52570e9171a7",
+  "epoch_metrics.csv": "f4b9d6089e5814d98bffa75198a9d5a8fbd6a9c9f0ce0168158ca17c7cc9d665",
+  "checkpoint_best.pth": "9284675ee9bd86f1ed0a1e7e4d8810b73252a593a45ad605e1fb650b78c744cf",
+  "checkpoint_last.pth": "b4a7a20ef9e09a6da9bae4298ee0c3c49344a136d1292375c09a8f2382c9e88d",
+  "metrics.json": "860f14b8082f57614a8c498a10eb78ec16830a362aee44503b09cbb22055b37c",
+  "pred.npy": "9596d8e0bad8a724ddc867707caac241f772129b5bcb56df93f21df9622ba3a0",
+  "true.npy": "186fbe99ca73dd1a609ad837a733e0c2f9cb16c8e597d59b7c1805c61cebea6f",
+  "forecast_index.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+}
