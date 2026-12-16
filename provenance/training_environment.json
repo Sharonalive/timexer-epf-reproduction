@@ -1,0 +1,20 @@
+{
+  "python_version": "3.9.21 (main, Dec 11 2024, 16:35:24) [MSC v.1929 64 bit (AMD64)]",
+  "packages": {
+    "torch": "2.0.1+cu118",
+    "numpy": "1.23.5",
+    "pandas": "1.5.3",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.2.2",
+    "matplotlib": "3.9.4",
+    "einops": "0.4.0",
+    "psutil": "7.0.0"
+  },
+  "cuda_runtime": "11.8",
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "total_bytes": 6441926656,
+    "compute_check": true
+  },
+  "scope": "Historical training environment; no new GPU measurement"
+}

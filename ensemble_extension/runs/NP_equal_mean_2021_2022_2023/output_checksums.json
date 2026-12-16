@@ -1,0 +1,7 @@
+{
+  "pred.npy": "452eeebc100c12338e03f58ecd2d435da15d33d455fc48982c374e4cee3b9fee",
+  "true.npy": "0d65ac19ed13f7c7dca0bf67d159f19edc8b855275db4e0b02b520ca9f9ef813",
+  "forecast_index.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788",
+  "members.json": "4f3f67be4ff6d6fd588e188e0740cb1ca92ac30d4cb9cdd22c32565c9b8657e8",
+  "metrics.json": "5f36060ae0e98eace698596e500e04f1f7f5c7177f3ae236e7711fdb4abc8b6b"
+}

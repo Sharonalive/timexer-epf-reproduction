@@ -1,0 +1,91 @@
+{
+  "dataset": "PJM",
+  "sha256": "dd3fe28f2bf332dce4f365a77e99634d68e0b753e6fb8923d6539ac85fbacc6e",
+  "rows": 52416,
+  "columns_original": [
+    "date",
+    " System load forecast",
+    " Zonal COMED load foecast",
+    "OT"
+  ],
+  "columns_model": [
+    " System load forecast",
+    " Zonal COMED load foecast",
+    "OT"
+  ],
+  "dtypes": {
+    "date": "object",
+    " System load forecast": "float64",
+    " Zonal COMED load foecast": "float64",
+    "OT": "float64"
+  },
+  "start": "2013-01-01 00:00:00",
+  "end": "2018-12-24 23:00:00",
+  "interval_counts_seconds": {
+    "3600.0": 52415
+  },
+  "duplicates": 0,
+  "missing": {
+    "date": 0,
+    " System load forecast": 0,
+    " Zonal COMED load foecast": 0,
+    "OT": 0
+  },
+  "infinity": 0,
+  "target": "OT",
+  "exogenous_columns": [
+    " System load forecast",
+    " Zonal COMED load foecast"
+  ],
+  "splits": {
+    "train": {
+      "target_start_row_0based": 0,
+      "target_end_exclusive": 36691,
+      "input_start_row": 0,
+      "windows": 36500,
+      "first_label": "2013-01-08 00:00:00",
+      "last_label": "2017-03-09 18:00:00",
+      "all_window_time_assertions": true
+    },
+    "val": {
+      "target_start_row_0based": 36691,
+      "target_end_exclusive": 41933,
+      "input_start_row": 36523,
+      "windows": 5219,
+      "first_label": "2017-03-09 19:00:00",
+      "last_label": "2017-10-14 04:00:00",
+      "all_window_time_assertions": true
+    },
+    "test": {
+      "target_start_row_0based": 41933,
+      "target_end_exclusive": 52416,
+      "input_start_row": 41765,
+      "windows": 10460,
+      "first_label": "2017-10-14 05:00:00",
+      "last_label": "2018-12-24 23:00:00",
+      "all_window_time_assertions": true
+    }
+  },
+  "train_rows": 36691,
+  "val_rows": 5242,
+  "test_rows": 10483,
+  "scaler_mean": [
+    91147.57425526695,
+    11402.341677795645,
+    31.537339969161383
+  ],
+  "scaler_scale": [
+    16180.834742629977,
+    2180.307408292587,
+    21.828908548225417
+  ],
+  "scaler_fit_rows": [
+    0,
+    36691
+  ],
+  "fixed_plot_sample_ids": [
+    0,
+    5229,
+    10459
+  ]
+}

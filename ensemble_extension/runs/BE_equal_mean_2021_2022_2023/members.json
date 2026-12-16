@@ -1,0 +1,32 @@
+{
+  "rule": "unweighted arithmetic mean; float64 accumulation",
+  "members": [
+    {
+      "seed": 2021,
+      "run_id": "BE_TimeXer_full_s2021_main_3259890db142",
+      "config_sha256": "3259890db142e8c49cf15cc2c423e3cadc8425b2b6fd1f6d912c824a5305a2ec",
+      "pred_sha256": "9596d8e0bad8a724ddc867707caac241f772129b5bcb56df93f21df9622ba3a0",
+      "best_checkpoint_sha256": "9284675ee9bd86f1ed0a1e7e4d8810b73252a593a45ad605e1fb650b78c744cf",
+      "best_val_mse": 0.919772416715888,
+      "weight": 0.3333333333333333
+    },
+    {
+      "seed": 2022,
+      "run_id": "BE_TimeXer_full_s2022_main_0937ccb8513f",
+      "config_sha256": "0937ccb8513f6bfdf2372bb6b366a2e59951d8ac8c98915ae3edcd37b026a8de",
+      "pred_sha256": "c90d85ddf1f7c2b309868431827a242ff757a835f550e0a3b58c6421e7899cce",
+      "best_checkpoint_sha256": "e33f994ccb8a080668e996636293e2f49885c9c998937667cc8432204f4ad970",
+      "best_val_mse": 0.939411412192188,
+      "weight": 0.3333333333333333
+    },
+    {
+      "seed": 2023,
+      "run_id": "BE_TimeXer_full_s2023_main_53bcf851649f",
+      "config_sha256": "53bcf851649f3b993514e0b8a3e87599567a4825fcef9b90aba12485c4b005f4",
+      "pred_sha256": "9ce97b9c17f7037b5f5bb318277b8033b68e2b7c8135ed2371bb197f18fd9060",
+      "best_checkpoint_sha256": "1b25f94dc5b3ab90e2832d3d445d0e8b410202bc0661d03d4919852c8b88c72d",
+      "best_val_mse": 0.926833834623277,
+      "weight": 0.3333333333333333
+    }
+  ]
+}

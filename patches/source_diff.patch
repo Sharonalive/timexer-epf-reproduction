@@ -1,0 +1,65 @@
+diff --git a/data_provider/data_loader.py b/data_provider/data_loader.py
+index c378613..3ffa1e7 100644
+--- a/data_provider/data_loader.py
++++ b/data_provider/data_loader.py
+@@ -7,9 +7,7 @@ import torch
+ from torch.utils.data import Dataset, DataLoader
+ from sklearn.preprocessing import StandardScaler
+ from utils.timefeatures import time_features
+-from data_provider.m4 import M4Dataset, M4Meta
+ from data_provider.uea import subsample, interpolate_missing, Normalizer
+-from sktime.datasets import load_from_tsfile_to_dataframe
+ import warnings
+ from utils.augmentation import run_augmentation_single
+ 
+@@ -326,6 +324,7 @@ class Dataset_M4(Dataset):
+         self.pred_len = size[2]
+ 
+         self.seasonal_patterns = seasonal_patterns
++        from data_provider.m4 import M4Meta
+         self.history_size = M4Meta.history_size[seasonal_patterns]
+         self.window_sampling_limit = int(self.history_size * self.pred_len)
+         self.flag = flag
+@@ -333,6 +332,7 @@ class Dataset_M4(Dataset):
+         self.__read_data__()
+ 
+     def __read_data__(self):
++        from data_provider.m4 import M4Dataset
+         # M4Dataset.initialize()
+         if self.flag == 'train':
+             dataset = M4Dataset.load(training=True, dataset_file=self.root_path)
+@@ -684,6 +684,7 @@ class UEAloader(Dataset):
+         return all_df, labels_df
+ 
+     def load_single(self, filepath):
++        from sktime.datasets import load_from_tsfile_to_dataframe
+         df, labels = load_from_tsfile_to_dataframe(filepath, return_separate_X_and_y=True,
+                                                              replace_missing_vals_with='NaN')
+         labels = pd.Series(labels, dtype="category")
+@@ -835,4 +836,4 @@ class Dataset_Meteorology(Dataset):
+         return l
+ 
+     def inverse_transform(self, data):
+-        return self.scaler.inverse_transform(data)
+\ No newline at end of file
++        return self.scaler.inverse_transform(data)
+diff --git a/layers/SelfAttention_Family.py b/layers/SelfAttention_Family.py
+index b151bff..b93d3d1 100644
+--- a/layers/SelfAttention_Family.py
++++ b/layers/SelfAttention_Family.py
+@@ -3,7 +3,6 @@ import torch.nn as nn
+ import numpy as np
+ from math import sqrt
+ from utils.masking import TriangularCausalMask, ProbMask
+-from reformer_pytorch import LSHSelfAttention
+ from einops import rearrange, repeat
+ 
+ 
+@@ -217,6 +216,7 @@ class ReformerLayer(nn.Module):
+     def __init__(self, attention, d_model, n_heads, d_keys=None,
+                  d_values=None, causal=False, bucket_size=4, n_hashes=4):
+         super().__init__()
++        from reformer_pytorch import LSHSelfAttention
+         self.bucket_size = bucket_size
+         self.attn = LSHSelfAttention(
+             dim=d_model,

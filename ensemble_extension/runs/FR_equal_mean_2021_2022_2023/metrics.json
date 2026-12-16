@@ -1,0 +1,17 @@
+{
+  "dataset": "FR",
+  "mean_single_mse": 0.3979849469137908,
+  "ensemble_mse": 0.3919100154133625,
+  "mse_improvement_pct": 1.5264224306815886,
+  "mean_single_mae": 0.21035785885605018,
+  "ensemble_mae": 0.20569877292700128,
+  "mae_improvement_pct": 2.2148380642327967,
+  "validation_selected_seed": 2023,
+  "validation_selected_mse": 0.4000291430634997,
+  "validation_selected_mae": 0.21078493248654756,
+  "mse_improvement_vs_validation_selected_pct": 2.029634038150155,
+  "mae_improvement_vs_validation_selected_pct": 2.4129616379818226,
+  "member_forecast_diversity_mse": 0.006074931500428384,
+  "model_count": 3,
+  "test_windows": 10460
+}

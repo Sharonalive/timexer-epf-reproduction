@@ -1,0 +1,1815 @@
+{
+  "format_version": 1,
+  "counts": {
+    "smoke": 4,
+    "main": 60,
+    "ablation": 18
+  },
+  "runs": [
+    {
+      "run_id": "NP_DLinear_full_s2021_smoke_d520918f5474",
+      "dataset": "NP",
+      "model": "DLinear",
+      "seed": 2021,
+      "suite": "smoke",
+      "shape": [
+        32,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/NP_DLinear_full_s2021_smoke_d520918f5474.npz",
+      "truth_file": "truth/NP_smoke_a1221bd9b26b.npz",
+      "index_file": "indices/NP_smoke_a1221bd9b26b.csv",
+      "original_pred_npy_sha256": "92b3f07b7c50009a9db417fe51b447becbc717efbacdf18d15c151a3261419d9",
+      "original_true_npy_sha256": "a1221bd9b26b8fc6f369e21398d03e4d4f94b8bbda809a78e39d2f7a7cb89d56",
+      "files_sha256": {
+        "predictions/NP_DLinear_full_s2021_smoke_d520918f5474.npz": "f9bb961e6c8958a58579d6494cb98aa039d9c63528fcfd2d621d741181f3c0a5",
+        "truth/NP_smoke_a1221bd9b26b.npz": "19def8e07e73667a4885069ebc71e5786bd480b47ad556d0f04ab1452ae98fa9",
+        "indices/NP_smoke_a1221bd9b26b.csv": "112a1fc6bb824e668642fa8032576ec167080f1e62cc64836f37fece49524d0f"
+      }
+    },
+    {
+      "run_id": "NP_iTransformer_full_s2021_smoke_0ceaabd17024",
+      "dataset": "NP",
+      "model": "iTransformer",
+      "seed": 2021,
+      "suite": "smoke",
+      "shape": [
+        32,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/NP_iTransformer_full_s2021_smoke_0ceaabd17024.npz",
+      "truth_file": "truth/NP_smoke_a1221bd9b26b.npz",
+      "index_file": "indices/NP_smoke_a1221bd9b26b.csv",
+      "original_pred_npy_sha256": "188c822c48444f6a48487c6a2b869702aa697a86f8490821027a2ff512d6a920",
+      "original_true_npy_sha256": "a1221bd9b26b8fc6f369e21398d03e4d4f94b8bbda809a78e39d2f7a7cb89d56",
+      "files_sha256": {
+        "predictions/NP_iTransformer_full_s2021_smoke_0ceaabd17024.npz": "d7af7dcb7450263b6461e6d5af7a1c5b1b143d3614497805ce3e974d4250d58e",
+        "truth/NP_smoke_a1221bd9b26b.npz": "19def8e07e73667a4885069ebc71e5786bd480b47ad556d0f04ab1452ae98fa9",
+        "indices/NP_smoke_a1221bd9b26b.csv": "112a1fc6bb824e668642fa8032576ec167080f1e62cc64836f37fece49524d0f"
+      }
+    },
+    {
+      "run_id": "NP_PatchTST_full_s2021_smoke_6b4533884791",
+      "dataset": "NP",
+      "model": "PatchTST",
+      "seed": 2021,
+      "suite": "smoke",
+      "shape": [
+        32,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/NP_PatchTST_full_s2021_smoke_6b4533884791.npz",
+      "truth_file": "truth/NP_smoke_a1221bd9b26b.npz",
+      "index_file": "indices/NP_smoke_a1221bd9b26b.csv",
+      "original_pred_npy_sha256": "36ff4faee549c3c773055988aaeec604f5eb54e6aa68e5b4a562961a1758cc99",
+      "original_true_npy_sha256": "a1221bd9b26b8fc6f369e21398d03e4d4f94b8bbda809a78e39d2f7a7cb89d56",
+      "files_sha256": {
+        "predictions/NP_PatchTST_full_s2021_smoke_6b4533884791.npz": "0ee76a233b8d91472f41ba181a923a51161ea408bad5185436163b50dbb3b54c",
+        "truth/NP_smoke_a1221bd9b26b.npz": "19def8e07e73667a4885069ebc71e5786bd480b47ad556d0f04ab1452ae98fa9",
+        "indices/NP_smoke_a1221bd9b26b.csv": "112a1fc6bb824e668642fa8032576ec167080f1e62cc64836f37fece49524d0f"
+      }
+    },
+    {
+      "run_id": "NP_TimeXer_full_s2021_smoke_7dc290295543",
+      "dataset": "NP",
+      "model": "TimeXer",
+      "seed": 2021,
+      "suite": "smoke",
+      "shape": [
+        8,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/NP_TimeXer_full_s2021_smoke_7dc290295543.npz",
+      "truth_file": "truth/NP_smoke_3aae9afb2116.npz",
+      "index_file": "indices/NP_smoke_3aae9afb2116.csv",
+      "original_pred_npy_sha256": "b4ffedb0e7b253d6afd5a3334fe55a766ebc389518947bf30504771618994388",
+      "original_true_npy_sha256": "3aae9afb2116eae29eba02ae9ec2d01c028f07be88bd04b99558158a04ed6d4d",
+      "files_sha256": {
+        "predictions/NP_TimeXer_full_s2021_smoke_7dc290295543.npz": "ed52879621a99d067f67fdfaed3b1697cb2c858df45966a202dcea231d7bb3d7",
+        "truth/NP_smoke_3aae9afb2116.npz": "5efceb2980fd2144c85cf08d94772261eedeb228447b7703d0863c4ce84a31b5",
+        "indices/NP_smoke_3aae9afb2116.csv": "9a84040691587f7ee38ddfc88a9e9ce2bd6967310dfad7540eb11693fc13e4cc"
+      }
+    },
+    {
+      "run_id": "NP_DLinear_full_s2021_main_98b064722324",
+      "dataset": "NP",
+      "model": "DLinear",
+      "seed": 2021,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/NP_DLinear_full_s2021_main_98b064722324.npz",
+      "truth_file": "truth/NP_formal_0d65ac19ed13.npz",
+      "index_file": "indices/NP_formal_0d65ac19ed13.csv",
+      "original_pred_npy_sha256": "093b1325e404326ee42ab6f06bddc5abac490a934ac620e74d3e831d4cba9c36",
+      "original_true_npy_sha256": "0d65ac19ed13f7c7dca0bf67d159f19edc8b855275db4e0b02b520ca9f9ef813",
+      "files_sha256": {
+        "predictions/NP_DLinear_full_s2021_main_98b064722324.npz": "dc207e89c102e101a1283d61234cac15bf6bf0fd22ac3f135e31e3deae0bc61a",
+        "truth/NP_formal_0d65ac19ed13.npz": "86890c1475545fb6334401069a52656fd4cd38c5bf437c5c4d74bd6675baf90b",
+        "indices/NP_formal_0d65ac19ed13.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788"
+      }
+    },
+    {
+      "run_id": "NP_iTransformer_full_s2021_main_7bb460bde770",
+      "dataset": "NP",
+      "model": "iTransformer",
+      "seed": 2021,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/NP_iTransformer_full_s2021_main_7bb460bde770.npz",
+      "truth_file": "truth/NP_formal_0d65ac19ed13.npz",
+      "index_file": "indices/NP_formal_0d65ac19ed13.csv",
+      "original_pred_npy_sha256": "8527945e454d5dcb171a4aaa342a62d56099cb1038107463a24c9a88e714c79b",
+      "original_true_npy_sha256": "0d65ac19ed13f7c7dca0bf67d159f19edc8b855275db4e0b02b520ca9f9ef813",
+      "files_sha256": {
+        "predictions/NP_iTransformer_full_s2021_main_7bb460bde770.npz": "ab67404bd32e6b0a03eedbd9c9b940c0b02e8abe8472f928a37afbf8f66c7722",
+        "truth/NP_formal_0d65ac19ed13.npz": "86890c1475545fb6334401069a52656fd4cd38c5bf437c5c4d74bd6675baf90b",
+        "indices/NP_formal_0d65ac19ed13.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788"
+      }
+    },
+    {
+      "run_id": "NP_PatchTST_full_s2021_main_24e77b18e003",
+      "dataset": "NP",
+      "model": "PatchTST",
+      "seed": 2021,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/NP_PatchTST_full_s2021_main_24e77b18e003.npz",
+      "truth_file": "truth/NP_formal_0d65ac19ed13.npz",
+      "index_file": "indices/NP_formal_0d65ac19ed13.csv",
+      "original_pred_npy_sha256": "23a99a58cb3b0898e9dec6d51401060d0f63207a6343d40d58a25d7832b3eefc",
+      "original_true_npy_sha256": "0d65ac19ed13f7c7dca0bf67d159f19edc8b855275db4e0b02b520ca9f9ef813",
+      "files_sha256": {
+        "predictions/NP_PatchTST_full_s2021_main_24e77b18e003.npz": "29729a9f639dbb3fd681e5332c1ed02a8132508111dcb8712ad5d8ffac9ff654",
+        "truth/NP_formal_0d65ac19ed13.npz": "86890c1475545fb6334401069a52656fd4cd38c5bf437c5c4d74bd6675baf90b",
+        "indices/NP_formal_0d65ac19ed13.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788"
+      }
+    },
+    {
+      "run_id": "NP_TimeXer_full_s2021_main_7fc6a5361f4e",
+      "dataset": "NP",
+      "model": "TimeXer",
+      "seed": 2021,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/NP_TimeXer_full_s2021_main_7fc6a5361f4e.npz",
+      "truth_file": "truth/NP_formal_0d65ac19ed13.npz",
+      "index_file": "indices/NP_formal_0d65ac19ed13.csv",
+      "original_pred_npy_sha256": "ff90ba647fd5a767cf2696e638885409de004c390a3fa763e3ab4be9d80ea012",
+      "original_true_npy_sha256": "0d65ac19ed13f7c7dca0bf67d159f19edc8b855275db4e0b02b520ca9f9ef813",
+      "files_sha256": {
+        "predictions/NP_TimeXer_full_s2021_main_7fc6a5361f4e.npz": "f107590c478bbe40fd43d96ed0617b4661523bb059464052918d3b65daab785d",
+        "truth/NP_formal_0d65ac19ed13.npz": "86890c1475545fb6334401069a52656fd4cd38c5bf437c5c4d74bd6675baf90b",
+        "indices/NP_formal_0d65ac19ed13.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788"
+      }
+    },
+    {
+      "run_id": "PJM_DLinear_full_s2021_main_d91286cd1800",
+      "dataset": "PJM",
+      "model": "DLinear",
+      "seed": 2021,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/PJM_DLinear_full_s2021_main_d91286cd1800.npz",
+      "truth_file": "truth/PJM_formal_d5b8b1479c2d.npz",
+      "index_file": "indices/PJM_formal_d5b8b1479c2d.csv",
+      "original_pred_npy_sha256": "d56c63c49585d633d11af32140be747510e1a4bb3107bcf6383157bba84d2d9f",
+      "original_true_npy_sha256": "d5b8b1479c2d177d436e921265f7796abdf64f96f786f4f85d1a0d11b6aa826c",
+      "files_sha256": {
+        "predictions/PJM_DLinear_full_s2021_main_d91286cd1800.npz": "45ffd5d3a4d8c99af33ad4d7064df7af2f688d59ed25a5312cb43c4741c15db7",
+        "truth/PJM_formal_d5b8b1479c2d.npz": "85e1859044162d58c4938b3b9588ce9ace3577a1242cce663ebc74f3f1fd6a8f",
+        "indices/PJM_formal_d5b8b1479c2d.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788"
+      }
+    },
+    {
+      "run_id": "PJM_iTransformer_full_s2021_main_df19303f4b2d",
+      "dataset": "PJM",
+      "model": "iTransformer",
+      "seed": 2021,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/PJM_iTransformer_full_s2021_main_df19303f4b2d.npz",
+      "truth_file": "truth/PJM_formal_d5b8b1479c2d.npz",
+      "index_file": "indices/PJM_formal_d5b8b1479c2d.csv",
+      "original_pred_npy_sha256": "193bb84a56d1480d7e7650df3bb2d3d60c85006fd753681992b45625dccbfe9e",
+      "original_true_npy_sha256": "d5b8b1479c2d177d436e921265f7796abdf64f96f786f4f85d1a0d11b6aa826c",
+      "files_sha256": {
+        "predictions/PJM_iTransformer_full_s2021_main_df19303f4b2d.npz": "c7cc6f349cdebf4c722b4e5389caa64d2da2fddbd81403142bdba1ab0670aa28",
+        "truth/PJM_formal_d5b8b1479c2d.npz": "85e1859044162d58c4938b3b9588ce9ace3577a1242cce663ebc74f3f1fd6a8f",
+        "indices/PJM_formal_d5b8b1479c2d.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788"
+      }
+    },
+    {
+      "run_id": "PJM_PatchTST_full_s2021_main_2884550dc438",
+      "dataset": "PJM",
+      "model": "PatchTST",
+      "seed": 2021,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/PJM_PatchTST_full_s2021_main_2884550dc438.npz",
+      "truth_file": "truth/PJM_formal_d5b8b1479c2d.npz",
+      "index_file": "indices/PJM_formal_d5b8b1479c2d.csv",
+      "original_pred_npy_sha256": "479fdd50cd486e84ded37a4edde05d25d97a5e56eb1b51a7c2646726f4bf42a7",
+      "original_true_npy_sha256": "d5b8b1479c2d177d436e921265f7796abdf64f96f786f4f85d1a0d11b6aa826c",
+      "files_sha256": {
+        "predictions/PJM_PatchTST_full_s2021_main_2884550dc438.npz": "9607b3a98bb5c85338dcdef8c6749b47ef67be55b9f9792a5c056f695e097e72",
+        "truth/PJM_formal_d5b8b1479c2d.npz": "85e1859044162d58c4938b3b9588ce9ace3577a1242cce663ebc74f3f1fd6a8f",
+        "indices/PJM_formal_d5b8b1479c2d.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788"
+      }
+    },
+    {
+      "run_id": "PJM_TimeXer_full_s2021_main_c5954e166293",
+      "dataset": "PJM",
+      "model": "TimeXer",
+      "seed": 2021,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/PJM_TimeXer_full_s2021_main_c5954e166293.npz",
+      "truth_file": "truth/PJM_formal_d5b8b1479c2d.npz",
+      "index_file": "indices/PJM_formal_d5b8b1479c2d.csv",
+      "original_pred_npy_sha256": "becbb95e7eaa9abf9aef7b07d622db51990c88f377859b47bc60d7228b721e46",
+      "original_true_npy_sha256": "d5b8b1479c2d177d436e921265f7796abdf64f96f786f4f85d1a0d11b6aa826c",
+      "files_sha256": {
+        "predictions/PJM_TimeXer_full_s2021_main_c5954e166293.npz": "c0ea89ea08a909de453d9db41204f3860ee725137cfbb1e372de73d643fa3ddc",
+        "truth/PJM_formal_d5b8b1479c2d.npz": "85e1859044162d58c4938b3b9588ce9ace3577a1242cce663ebc74f3f1fd6a8f",
+        "indices/PJM_formal_d5b8b1479c2d.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788"
+      }
+    },
+    {
+      "run_id": "BE_DLinear_full_s2021_main_a60df50ca0ff",
+      "dataset": "BE",
+      "model": "DLinear",
+      "seed": 2021,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/BE_DLinear_full_s2021_main_a60df50ca0ff.npz",
+      "truth_file": "truth/BE_formal_186fbe99ca73.npz",
+      "index_file": "indices/BE_formal_186fbe99ca73.csv",
+      "original_pred_npy_sha256": "2bdc4cbb562396420eeceaf8dbf85d71651cad5622d8a7a80237e2b514115f4a",
+      "original_true_npy_sha256": "186fbe99ca73dd1a609ad837a733e0c2f9cb16c8e597d59b7c1805c61cebea6f",
+      "files_sha256": {
+        "predictions/BE_DLinear_full_s2021_main_a60df50ca0ff.npz": "aa5597c974f7038de1983dee33f077d79375dde9751a2dc9aebb709c800c0ae5",
+        "truth/BE_formal_186fbe99ca73.npz": "c35ede95f34ac6f5a822fed4a434e8462ba6f63fc8dcf26fbef32eb9d504ab74",
+        "indices/BE_formal_186fbe99ca73.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+      }
+    },
+    {
+      "run_id": "BE_iTransformer_full_s2021_main_94dd28835a2c",
+      "dataset": "BE",
+      "model": "iTransformer",
+      "seed": 2021,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/BE_iTransformer_full_s2021_main_94dd28835a2c.npz",
+      "truth_file": "truth/BE_formal_186fbe99ca73.npz",
+      "index_file": "indices/BE_formal_186fbe99ca73.csv",
+      "original_pred_npy_sha256": "e17c72f9b430069146c2f6d0e4a98078de1c02eb6d371536eafccf9348530710",
+      "original_true_npy_sha256": "186fbe99ca73dd1a609ad837a733e0c2f9cb16c8e597d59b7c1805c61cebea6f",
+      "files_sha256": {
+        "predictions/BE_iTransformer_full_s2021_main_94dd28835a2c.npz": "5b81f3eea61e6ce99f4f806f194085a181c209e3b1a309281f00f902c63a235f",
+        "truth/BE_formal_186fbe99ca73.npz": "c35ede95f34ac6f5a822fed4a434e8462ba6f63fc8dcf26fbef32eb9d504ab74",
+        "indices/BE_formal_186fbe99ca73.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+      }
+    },
+    {
+      "run_id": "BE_PatchTST_full_s2021_main_e4b035401164",
+      "dataset": "BE",
+      "model": "PatchTST",
+      "seed": 2021,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/BE_PatchTST_full_s2021_main_e4b035401164.npz",
+      "truth_file": "truth/BE_formal_186fbe99ca73.npz",
+      "index_file": "indices/BE_formal_186fbe99ca73.csv",
+      "original_pred_npy_sha256": "50e8a8192390fb91a788f2d844e61024e1bffe30f64e77a3d6cd9e778e4ef21f",
+      "original_true_npy_sha256": "186fbe99ca73dd1a609ad837a733e0c2f9cb16c8e597d59b7c1805c61cebea6f",
+      "files_sha256": {
+        "predictions/BE_PatchTST_full_s2021_main_e4b035401164.npz": "76d1f04d60dcce1400b2d4796ee9c97301375a4a45390425ea5d1e853406f928",
+        "truth/BE_formal_186fbe99ca73.npz": "c35ede95f34ac6f5a822fed4a434e8462ba6f63fc8dcf26fbef32eb9d504ab74",
+        "indices/BE_formal_186fbe99ca73.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+      }
+    },
+    {
+      "run_id": "BE_TimeXer_full_s2021_main_3259890db142",
+      "dataset": "BE",
+      "model": "TimeXer",
+      "seed": 2021,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/BE_TimeXer_full_s2021_main_3259890db142.npz",
+      "truth_file": "truth/BE_formal_186fbe99ca73.npz",
+      "index_file": "indices/BE_formal_186fbe99ca73.csv",
+      "original_pred_npy_sha256": "9596d8e0bad8a724ddc867707caac241f772129b5bcb56df93f21df9622ba3a0",
+      "original_true_npy_sha256": "186fbe99ca73dd1a609ad837a733e0c2f9cb16c8e597d59b7c1805c61cebea6f",
+      "files_sha256": {
+        "predictions/BE_TimeXer_full_s2021_main_3259890db142.npz": "c283098165b1f18f26cb4165edd7febb9b6a49399e7068cf0c43fb4879e71854",
+        "truth/BE_formal_186fbe99ca73.npz": "c35ede95f34ac6f5a822fed4a434e8462ba6f63fc8dcf26fbef32eb9d504ab74",
+        "indices/BE_formal_186fbe99ca73.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+      }
+    },
+    {
+      "run_id": "FR_DLinear_full_s2021_main_6d73d3fe16fa",
+      "dataset": "FR",
+      "model": "DLinear",
+      "seed": 2021,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/FR_DLinear_full_s2021_main_6d73d3fe16fa.npz",
+      "truth_file": "truth/FR_formal_63f37d2beb75.npz",
+      "index_file": "indices/FR_formal_63f37d2beb75.csv",
+      "original_pred_npy_sha256": "d488d7521d008deabbb957e4ca8a56ec0278e08d3dbc77d9079a0bb740d5bb22",
+      "original_true_npy_sha256": "63f37d2beb75188c1dd080f314e5e16b36b0e1d4ae9e8eff6732c26c299b3ecc",
+      "files_sha256": {
+        "predictions/FR_DLinear_full_s2021_main_6d73d3fe16fa.npz": "a6ba26aebcffa9c10a006ada6353c682b470e465a202ae9a1f66595d1e9c2f38",
+        "truth/FR_formal_63f37d2beb75.npz": "16e10b47059f75855c8d04648e07aec91ce90ad6b7dcd682293dc0f4b2df51ad",
+        "indices/FR_formal_63f37d2beb75.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+      }
+    },
+    {
+      "run_id": "FR_iTransformer_full_s2021_main_1fd2feec31eb",
+      "dataset": "FR",
+      "model": "iTransformer",
+      "seed": 2021,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/FR_iTransformer_full_s2021_main_1fd2feec31eb.npz",
+      "truth_file": "truth/FR_formal_63f37d2beb75.npz",
+      "index_file": "indices/FR_formal_63f37d2beb75.csv",
+      "original_pred_npy_sha256": "f1af4f81abe2f66f41e3eedede12dfa843c2ef5667e2f384e6e20bb6393d0ba9",
+      "original_true_npy_sha256": "63f37d2beb75188c1dd080f314e5e16b36b0e1d4ae9e8eff6732c26c299b3ecc",
+      "files_sha256": {
+        "predictions/FR_iTransformer_full_s2021_main_1fd2feec31eb.npz": "b6ec6c9f94fcf4fd380f9cd9e324620c6ea4b5c24637a1ee69c65945a0eba47b",
+        "truth/FR_formal_63f37d2beb75.npz": "16e10b47059f75855c8d04648e07aec91ce90ad6b7dcd682293dc0f4b2df51ad",
+        "indices/FR_formal_63f37d2beb75.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+      }
+    },
+    {
+      "run_id": "FR_PatchTST_full_s2021_main_a8776ce1e958",
+      "dataset": "FR",
+      "model": "PatchTST",
+      "seed": 2021,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/FR_PatchTST_full_s2021_main_a8776ce1e958.npz",
+      "truth_file": "truth/FR_formal_63f37d2beb75.npz",
+      "index_file": "indices/FR_formal_63f37d2beb75.csv",
+      "original_pred_npy_sha256": "f0f56d4df31c881e84976b55bdfe3662a83b10e998f364333b66b129b689b5b0",
+      "original_true_npy_sha256": "63f37d2beb75188c1dd080f314e5e16b36b0e1d4ae9e8eff6732c26c299b3ecc",
+      "files_sha256": {
+        "predictions/FR_PatchTST_full_s2021_main_a8776ce1e958.npz": "aace501e9ef91a7685e9344e2aeb0e0712a67abc094633982a205f739da9754e",
+        "truth/FR_formal_63f37d2beb75.npz": "16e10b47059f75855c8d04648e07aec91ce90ad6b7dcd682293dc0f4b2df51ad",
+        "indices/FR_formal_63f37d2beb75.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+      }
+    },
+    {
+      "run_id": "FR_TimeXer_full_s2021_main_dc39d12df8b3",
+      "dataset": "FR",
+      "model": "TimeXer",
+      "seed": 2021,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/FR_TimeXer_full_s2021_main_dc39d12df8b3.npz",
+      "truth_file": "truth/FR_formal_63f37d2beb75.npz",
+      "index_file": "indices/FR_formal_63f37d2beb75.csv",
+      "original_pred_npy_sha256": "96fcc07c38141f2ee72927427bdbe5e8a0af6147ba58776f9a97a806ac9532a3",
+      "original_true_npy_sha256": "63f37d2beb75188c1dd080f314e5e16b36b0e1d4ae9e8eff6732c26c299b3ecc",
+      "files_sha256": {
+        "predictions/FR_TimeXer_full_s2021_main_dc39d12df8b3.npz": "3a201011e94c6292cd583b9af5049bd7daa7488b5f29c6e85d55becfaf519404",
+        "truth/FR_formal_63f37d2beb75.npz": "16e10b47059f75855c8d04648e07aec91ce90ad6b7dcd682293dc0f4b2df51ad",
+        "indices/FR_formal_63f37d2beb75.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+      }
+    },
+    {
+      "run_id": "DE_DLinear_full_s2021_main_5e5027c7dba9",
+      "dataset": "DE",
+      "model": "DLinear",
+      "seed": 2021,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/DE_DLinear_full_s2021_main_5e5027c7dba9.npz",
+      "truth_file": "truth/DE_formal_cc7f4db59227.npz",
+      "index_file": "indices/DE_formal_cc7f4db59227.csv",
+      "original_pred_npy_sha256": "6cc975612cf99219cff1f190a24b63a1e856f2cbfb5519e0ac68da8b836faf30",
+      "original_true_npy_sha256": "cc7f4db59227556f9d1c4c30ed57f2d646dcd923c59c874ba35a1e19d92d0085",
+      "files_sha256": {
+        "predictions/DE_DLinear_full_s2021_main_5e5027c7dba9.npz": "bd077b0fe060fe1512344e52d7970e79b080009474ceba6509e572aaf357fb07",
+        "truth/DE_formal_cc7f4db59227.npz": "cc671bf99e29af97914dc959c7f001b08841b0c19bd0a571506faf14c24edfad",
+        "indices/DE_formal_cc7f4db59227.csv": "6bf688537f2a6cda47ee076af77ba0eab366e6f2ffcd4f71ff08726ba525416d"
+      }
+    },
+    {
+      "run_id": "DE_iTransformer_full_s2021_main_fa2ce6b60bfa",
+      "dataset": "DE",
+      "model": "iTransformer",
+      "seed": 2021,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/DE_iTransformer_full_s2021_main_fa2ce6b60bfa.npz",
+      "truth_file": "truth/DE_formal_cc7f4db59227.npz",
+      "index_file": "indices/DE_formal_cc7f4db59227.csv",
+      "original_pred_npy_sha256": "680caac54d734eb0db049ea1e912032f02894ec674f0ae72176f1684567658f4",
+      "original_true_npy_sha256": "cc7f4db59227556f9d1c4c30ed57f2d646dcd923c59c874ba35a1e19d92d0085",
+      "files_sha256": {
+        "predictions/DE_iTransformer_full_s2021_main_fa2ce6b60bfa.npz": "61d4b98aa7edef516f89c932d32998d186ec572566d774cd0e7ff3698e881eca",
+        "truth/DE_formal_cc7f4db59227.npz": "cc671bf99e29af97914dc959c7f001b08841b0c19bd0a571506faf14c24edfad",
+        "indices/DE_formal_cc7f4db59227.csv": "6bf688537f2a6cda47ee076af77ba0eab366e6f2ffcd4f71ff08726ba525416d"
+      }
+    },
+    {
+      "run_id": "DE_PatchTST_full_s2021_main_53f30e221a58",
+      "dataset": "DE",
+      "model": "PatchTST",
+      "seed": 2021,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/DE_PatchTST_full_s2021_main_53f30e221a58.npz",
+      "truth_file": "truth/DE_formal_cc7f4db59227.npz",
+      "index_file": "indices/DE_formal_cc7f4db59227.csv",
+      "original_pred_npy_sha256": "ed7bb359ddc528d156849f6445b4586baa71b37ee0538645d693a2fac75e1b60",
+      "original_true_npy_sha256": "cc7f4db59227556f9d1c4c30ed57f2d646dcd923c59c874ba35a1e19d92d0085",
+      "files_sha256": {
+        "predictions/DE_PatchTST_full_s2021_main_53f30e221a58.npz": "8ff16997cac58713ebe80de1de5158b111adc0ab08a479866591a2299514b8bd",
+        "truth/DE_formal_cc7f4db59227.npz": "cc671bf99e29af97914dc959c7f001b08841b0c19bd0a571506faf14c24edfad",
+        "indices/DE_formal_cc7f4db59227.csv": "6bf688537f2a6cda47ee076af77ba0eab366e6f2ffcd4f71ff08726ba525416d"
+      }
+    },
+    {
+      "run_id": "DE_TimeXer_full_s2021_main_217129162a13",
+      "dataset": "DE",
+      "model": "TimeXer",
+      "seed": 2021,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/DE_TimeXer_full_s2021_main_217129162a13.npz",
+      "truth_file": "truth/DE_formal_cc7f4db59227.npz",
+      "index_file": "indices/DE_formal_cc7f4db59227.csv",
+      "original_pred_npy_sha256": "7b0d8b829819cf2837ef1d0b2d9dd81ccb4c3366fc8fea2995967c2a5157046f",
+      "original_true_npy_sha256": "cc7f4db59227556f9d1c4c30ed57f2d646dcd923c59c874ba35a1e19d92d0085",
+      "files_sha256": {
+        "predictions/DE_TimeXer_full_s2021_main_217129162a13.npz": "d05e3e8c8d4331f0b283b6584bfe6f33e8fc0238660bdad2cf86735610cb7ddd",
+        "truth/DE_formal_cc7f4db59227.npz": "cc671bf99e29af97914dc959c7f001b08841b0c19bd0a571506faf14c24edfad",
+        "indices/DE_formal_cc7f4db59227.csv": "6bf688537f2a6cda47ee076af77ba0eab366e6f2ffcd4f71ff08726ba525416d"
+      }
+    },
+    {
+      "run_id": "NP_DLinear_full_s2022_main_f504d2e7a11a",
+      "dataset": "NP",
+      "model": "DLinear",
+      "seed": 2022,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/NP_DLinear_full_s2022_main_f504d2e7a11a.npz",
+      "truth_file": "truth/NP_formal_0d65ac19ed13.npz",
+      "index_file": "indices/NP_formal_0d65ac19ed13.csv",
+      "original_pred_npy_sha256": "d4dd554182a18332081a2996edb8af3adf6ae9ca8b57e7fe8b98541ccb4dd991",
+      "original_true_npy_sha256": "0d65ac19ed13f7c7dca0bf67d159f19edc8b855275db4e0b02b520ca9f9ef813",
+      "files_sha256": {
+        "predictions/NP_DLinear_full_s2022_main_f504d2e7a11a.npz": "e1fb02f69043ae7c20be55800683197d303b84a3169c96694c1b62537d42f2ef",
+        "truth/NP_formal_0d65ac19ed13.npz": "86890c1475545fb6334401069a52656fd4cd38c5bf437c5c4d74bd6675baf90b",
+        "indices/NP_formal_0d65ac19ed13.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788"
+      }
+    },
+    {
+      "run_id": "NP_iTransformer_full_s2022_main_122f082c2468",
+      "dataset": "NP",
+      "model": "iTransformer",
+      "seed": 2022,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/NP_iTransformer_full_s2022_main_122f082c2468.npz",
+      "truth_file": "truth/NP_formal_0d65ac19ed13.npz",
+      "index_file": "indices/NP_formal_0d65ac19ed13.csv",
+      "original_pred_npy_sha256": "47609d0d807f865415fd271ca8c99b5e28743ac211a489536edcd610832105c8",
+      "original_true_npy_sha256": "0d65ac19ed13f7c7dca0bf67d159f19edc8b855275db4e0b02b520ca9f9ef813",
+      "files_sha256": {
+        "predictions/NP_iTransformer_full_s2022_main_122f082c2468.npz": "2b6efb8d5bd6850f1918f77190050658bc05e9ed5ae0cbc6cdf2bb71aca34777",
+        "truth/NP_formal_0d65ac19ed13.npz": "86890c1475545fb6334401069a52656fd4cd38c5bf437c5c4d74bd6675baf90b",
+        "indices/NP_formal_0d65ac19ed13.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788"
+      }
+    },
+    {
+      "run_id": "NP_PatchTST_full_s2022_main_7b92790dce97",
+      "dataset": "NP",
+      "model": "PatchTST",
+      "seed": 2022,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/NP_PatchTST_full_s2022_main_7b92790dce97.npz",
+      "truth_file": "truth/NP_formal_0d65ac19ed13.npz",
+      "index_file": "indices/NP_formal_0d65ac19ed13.csv",
+      "original_pred_npy_sha256": "5f999d48b8667290424708a2b8bb4adf86ed08bf51d67befa850a144ddd49cbd",
+      "original_true_npy_sha256": "0d65ac19ed13f7c7dca0bf67d159f19edc8b855275db4e0b02b520ca9f9ef813",
+      "files_sha256": {
+        "predictions/NP_PatchTST_full_s2022_main_7b92790dce97.npz": "221880ed72f373e699f0b8a21c143f370a40212fc2c5c5164e78d056c1cc85f0",
+        "truth/NP_formal_0d65ac19ed13.npz": "86890c1475545fb6334401069a52656fd4cd38c5bf437c5c4d74bd6675baf90b",
+        "indices/NP_formal_0d65ac19ed13.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788"
+      }
+    },
+    {
+      "run_id": "NP_TimeXer_full_s2022_main_951be7954e29",
+      "dataset": "NP",
+      "model": "TimeXer",
+      "seed": 2022,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/NP_TimeXer_full_s2022_main_951be7954e29.npz",
+      "truth_file": "truth/NP_formal_0d65ac19ed13.npz",
+      "index_file": "indices/NP_formal_0d65ac19ed13.csv",
+      "original_pred_npy_sha256": "99a08255b5e4e1fcd289377f01a4e0b1617b003d3ca40b9d5a37929ee5592465",
+      "original_true_npy_sha256": "0d65ac19ed13f7c7dca0bf67d159f19edc8b855275db4e0b02b520ca9f9ef813",
+      "files_sha256": {
+        "predictions/NP_TimeXer_full_s2022_main_951be7954e29.npz": "127f0f0f0eab36100cd74965a0ae2b8e0b9ea020bfe9630a435c552ed733de94",
+        "truth/NP_formal_0d65ac19ed13.npz": "86890c1475545fb6334401069a52656fd4cd38c5bf437c5c4d74bd6675baf90b",
+        "indices/NP_formal_0d65ac19ed13.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788"
+      }
+    },
+    {
+      "run_id": "PJM_DLinear_full_s2022_main_0aec14aa3f61",
+      "dataset": "PJM",
+      "model": "DLinear",
+      "seed": 2022,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/PJM_DLinear_full_s2022_main_0aec14aa3f61.npz",
+      "truth_file": "truth/PJM_formal_d5b8b1479c2d.npz",
+      "index_file": "indices/PJM_formal_d5b8b1479c2d.csv",
+      "original_pred_npy_sha256": "fc70cd0f49714396f34a00b118eb675b1280ce9e52228b52f18bcaa74be91889",
+      "original_true_npy_sha256": "d5b8b1479c2d177d436e921265f7796abdf64f96f786f4f85d1a0d11b6aa826c",
+      "files_sha256": {
+        "predictions/PJM_DLinear_full_s2022_main_0aec14aa3f61.npz": "0f2f4e65305052ceb20f5768b3a8ca5e1b6fa5bc02502c7f354deeb2881a146d",
+        "truth/PJM_formal_d5b8b1479c2d.npz": "85e1859044162d58c4938b3b9588ce9ace3577a1242cce663ebc74f3f1fd6a8f",
+        "indices/PJM_formal_d5b8b1479c2d.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788"
+      }
+    },
+    {
+      "run_id": "PJM_iTransformer_full_s2022_main_8f798fc15800",
+      "dataset": "PJM",
+      "model": "iTransformer",
+      "seed": 2022,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/PJM_iTransformer_full_s2022_main_8f798fc15800.npz",
+      "truth_file": "truth/PJM_formal_d5b8b1479c2d.npz",
+      "index_file": "indices/PJM_formal_d5b8b1479c2d.csv",
+      "original_pred_npy_sha256": "7a118847e481e3a27434af88d5762b7d4cfa138789b76e5d4291ee602ea3da0f",
+      "original_true_npy_sha256": "d5b8b1479c2d177d436e921265f7796abdf64f96f786f4f85d1a0d11b6aa826c",
+      "files_sha256": {
+        "predictions/PJM_iTransformer_full_s2022_main_8f798fc15800.npz": "810339cc8168c0b76c5f724306bc349b94b4798f494ab7d352af36a3c7f5cd1d",
+        "truth/PJM_formal_d5b8b1479c2d.npz": "85e1859044162d58c4938b3b9588ce9ace3577a1242cce663ebc74f3f1fd6a8f",
+        "indices/PJM_formal_d5b8b1479c2d.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788"
+      }
+    },
+    {
+      "run_id": "PJM_PatchTST_full_s2022_main_2982a2e909e2",
+      "dataset": "PJM",
+      "model": "PatchTST",
+      "seed": 2022,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/PJM_PatchTST_full_s2022_main_2982a2e909e2.npz",
+      "truth_file": "truth/PJM_formal_d5b8b1479c2d.npz",
+      "index_file": "indices/PJM_formal_d5b8b1479c2d.csv",
+      "original_pred_npy_sha256": "0218e330ff035bc34a8dccbd2493129f525529b0b0e1dfe283350026b04b0ab3",
+      "original_true_npy_sha256": "d5b8b1479c2d177d436e921265f7796abdf64f96f786f4f85d1a0d11b6aa826c",
+      "files_sha256": {
+        "predictions/PJM_PatchTST_full_s2022_main_2982a2e909e2.npz": "3766d50fcf27c7b5bbd7966ddfada96f09bf7391d506711e0cdf90a686dd9050",
+        "truth/PJM_formal_d5b8b1479c2d.npz": "85e1859044162d58c4938b3b9588ce9ace3577a1242cce663ebc74f3f1fd6a8f",
+        "indices/PJM_formal_d5b8b1479c2d.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788"
+      }
+    },
+    {
+      "run_id": "PJM_TimeXer_full_s2022_main_633ccf0ad9dd",
+      "dataset": "PJM",
+      "model": "TimeXer",
+      "seed": 2022,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/PJM_TimeXer_full_s2022_main_633ccf0ad9dd.npz",
+      "truth_file": "truth/PJM_formal_d5b8b1479c2d.npz",
+      "index_file": "indices/PJM_formal_d5b8b1479c2d.csv",
+      "original_pred_npy_sha256": "1300df381d8dab750cb632ba433454b152f1a82aff52a86cbe81fd07f2f37369",
+      "original_true_npy_sha256": "d5b8b1479c2d177d436e921265f7796abdf64f96f786f4f85d1a0d11b6aa826c",
+      "files_sha256": {
+        "predictions/PJM_TimeXer_full_s2022_main_633ccf0ad9dd.npz": "211eb52852c3c6a665f6e3a6799be6a8daf206b434e74f1411d51885df5616e3",
+        "truth/PJM_formal_d5b8b1479c2d.npz": "85e1859044162d58c4938b3b9588ce9ace3577a1242cce663ebc74f3f1fd6a8f",
+        "indices/PJM_formal_d5b8b1479c2d.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788"
+      }
+    },
+    {
+      "run_id": "BE_DLinear_full_s2022_main_c0c8112d73f3",
+      "dataset": "BE",
+      "model": "DLinear",
+      "seed": 2022,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/BE_DLinear_full_s2022_main_c0c8112d73f3.npz",
+      "truth_file": "truth/BE_formal_186fbe99ca73.npz",
+      "index_file": "indices/BE_formal_186fbe99ca73.csv",
+      "original_pred_npy_sha256": "fabbd11ce9b44639e99cc6443f522fa92f03253edd1f85d495b0c0a9b71f2b05",
+      "original_true_npy_sha256": "186fbe99ca73dd1a609ad837a733e0c2f9cb16c8e597d59b7c1805c61cebea6f",
+      "files_sha256": {
+        "predictions/BE_DLinear_full_s2022_main_c0c8112d73f3.npz": "48d75973ce8ca9790cc1cf8f881507c03c7b8f183c041a2244cbdf71a127c822",
+        "truth/BE_formal_186fbe99ca73.npz": "c35ede95f34ac6f5a822fed4a434e8462ba6f63fc8dcf26fbef32eb9d504ab74",
+        "indices/BE_formal_186fbe99ca73.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+      }
+    },
+    {
+      "run_id": "BE_iTransformer_full_s2022_main_03b120be6b4e",
+      "dataset": "BE",
+      "model": "iTransformer",
+      "seed": 2022,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/BE_iTransformer_full_s2022_main_03b120be6b4e.npz",
+      "truth_file": "truth/BE_formal_186fbe99ca73.npz",
+      "index_file": "indices/BE_formal_186fbe99ca73.csv",
+      "original_pred_npy_sha256": "48ceea189b4a65e16fabe6188922df8a850fcb58ebe673a602c40586aae7c667",
+      "original_true_npy_sha256": "186fbe99ca73dd1a609ad837a733e0c2f9cb16c8e597d59b7c1805c61cebea6f",
+      "files_sha256": {
+        "predictions/BE_iTransformer_full_s2022_main_03b120be6b4e.npz": "45e2c4cc147c0fccfd468ec45d2d058eb3568d67b42a1771b24a4daadc2abced",
+        "truth/BE_formal_186fbe99ca73.npz": "c35ede95f34ac6f5a822fed4a434e8462ba6f63fc8dcf26fbef32eb9d504ab74",
+        "indices/BE_formal_186fbe99ca73.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+      }
+    },
+    {
+      "run_id": "BE_PatchTST_full_s2022_main_d5c7fd1e5882",
+      "dataset": "BE",
+      "model": "PatchTST",
+      "seed": 2022,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/BE_PatchTST_full_s2022_main_d5c7fd1e5882.npz",
+      "truth_file": "truth/BE_formal_186fbe99ca73.npz",
+      "index_file": "indices/BE_formal_186fbe99ca73.csv",
+      "original_pred_npy_sha256": "35568b61dae574eba362515cdb798964df48cf4dae85d27145475a4eedbde12f",
+      "original_true_npy_sha256": "186fbe99ca73dd1a609ad837a733e0c2f9cb16c8e597d59b7c1805c61cebea6f",
+      "files_sha256": {
+        "predictions/BE_PatchTST_full_s2022_main_d5c7fd1e5882.npz": "cf63e3b204fbccd2833f140ace01476882b78c723ffcb06d1a6db03608628deb",
+        "truth/BE_formal_186fbe99ca73.npz": "c35ede95f34ac6f5a822fed4a434e8462ba6f63fc8dcf26fbef32eb9d504ab74",
+        "indices/BE_formal_186fbe99ca73.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+      }
+    },
+    {
+      "run_id": "BE_TimeXer_full_s2022_main_0937ccb8513f",
+      "dataset": "BE",
+      "model": "TimeXer",
+      "seed": 2022,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/BE_TimeXer_full_s2022_main_0937ccb8513f.npz",
+      "truth_file": "truth/BE_formal_186fbe99ca73.npz",
+      "index_file": "indices/BE_formal_186fbe99ca73.csv",
+      "original_pred_npy_sha256": "c90d85ddf1f7c2b309868431827a242ff757a835f550e0a3b58c6421e7899cce",
+      "original_true_npy_sha256": "186fbe99ca73dd1a609ad837a733e0c2f9cb16c8e597d59b7c1805c61cebea6f",
+      "files_sha256": {
+        "predictions/BE_TimeXer_full_s2022_main_0937ccb8513f.npz": "f1d0b8a89ef676c2b2aa57a101ced68594d1451f64f4af7d8577412df8aabad6",
+        "truth/BE_formal_186fbe99ca73.npz": "c35ede95f34ac6f5a822fed4a434e8462ba6f63fc8dcf26fbef32eb9d504ab74",
+        "indices/BE_formal_186fbe99ca73.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+      }
+    },
+    {
+      "run_id": "FR_DLinear_full_s2022_main_d386723220ac",
+      "dataset": "FR",
+      "model": "DLinear",
+      "seed": 2022,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/FR_DLinear_full_s2022_main_d386723220ac.npz",
+      "truth_file": "truth/FR_formal_63f37d2beb75.npz",
+      "index_file": "indices/FR_formal_63f37d2beb75.csv",
+      "original_pred_npy_sha256": "1daa3aa8b8b9a08e372d5b10aab8c283efc9e8a3d3c3a3bbeb0d8aa8424f1671",
+      "original_true_npy_sha256": "63f37d2beb75188c1dd080f314e5e16b36b0e1d4ae9e8eff6732c26c299b3ecc",
+      "files_sha256": {
+        "predictions/FR_DLinear_full_s2022_main_d386723220ac.npz": "442c49bcd7bd78c21b62c79d7f8c726644de21cd6c97501b86e06de79f04eb53",
+        "truth/FR_formal_63f37d2beb75.npz": "16e10b47059f75855c8d04648e07aec91ce90ad6b7dcd682293dc0f4b2df51ad",
+        "indices/FR_formal_63f37d2beb75.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+      }
+    },
+    {
+      "run_id": "FR_iTransformer_full_s2022_main_c91a85f98eaf",
+      "dataset": "FR",
+      "model": "iTransformer",
+      "seed": 2022,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/FR_iTransformer_full_s2022_main_c91a85f98eaf.npz",
+      "truth_file": "truth/FR_formal_63f37d2beb75.npz",
+      "index_file": "indices/FR_formal_63f37d2beb75.csv",
+      "original_pred_npy_sha256": "a260e6483f63da62610991b6e49ccb48a26fa9f2bd1e7055c9dda74dd3d5df56",
+      "original_true_npy_sha256": "63f37d2beb75188c1dd080f314e5e16b36b0e1d4ae9e8eff6732c26c299b3ecc",
+      "files_sha256": {
+        "predictions/FR_iTransformer_full_s2022_main_c91a85f98eaf.npz": "72dfbd04300a36ff3e6d65790cd3243e5d1ad87b4d430053928aee661ea7e995",
+        "truth/FR_formal_63f37d2beb75.npz": "16e10b47059f75855c8d04648e07aec91ce90ad6b7dcd682293dc0f4b2df51ad",
+        "indices/FR_formal_63f37d2beb75.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+      }
+    },
+    {
+      "run_id": "FR_PatchTST_full_s2022_main_ce65388248d8",
+      "dataset": "FR",
+      "model": "PatchTST",
+      "seed": 2022,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/FR_PatchTST_full_s2022_main_ce65388248d8.npz",
+      "truth_file": "truth/FR_formal_63f37d2beb75.npz",
+      "index_file": "indices/FR_formal_63f37d2beb75.csv",
+      "original_pred_npy_sha256": "a8187cf37e6fb7e673978a1d74ac11c1fe1d4c5e99fc9362f62a50ca331191b4",
+      "original_true_npy_sha256": "63f37d2beb75188c1dd080f314e5e16b36b0e1d4ae9e8eff6732c26c299b3ecc",
+      "files_sha256": {
+        "predictions/FR_PatchTST_full_s2022_main_ce65388248d8.npz": "0c8b5379ae6a1ccb8bb0d6f85911b20e3d817a80e9d5435ac87268a611e9f74d",
+        "truth/FR_formal_63f37d2beb75.npz": "16e10b47059f75855c8d04648e07aec91ce90ad6b7dcd682293dc0f4b2df51ad",
+        "indices/FR_formal_63f37d2beb75.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+      }
+    },
+    {
+      "run_id": "FR_TimeXer_full_s2022_main_7bf15163e516",
+      "dataset": "FR",
+      "model": "TimeXer",
+      "seed": 2022,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/FR_TimeXer_full_s2022_main_7bf15163e516.npz",
+      "truth_file": "truth/FR_formal_63f37d2beb75.npz",
+      "index_file": "indices/FR_formal_63f37d2beb75.csv",
+      "original_pred_npy_sha256": "f6d453d6281919d84cf6d4b1d65e2b81bc784e1a3b6de25d359b38f91c096017",
+      "original_true_npy_sha256": "63f37d2beb75188c1dd080f314e5e16b36b0e1d4ae9e8eff6732c26c299b3ecc",
+      "files_sha256": {
+        "predictions/FR_TimeXer_full_s2022_main_7bf15163e516.npz": "f979ced22cb828f60e25e28b415cbdd7056af01c6eeab69971d8c375f067f039",
+        "truth/FR_formal_63f37d2beb75.npz": "16e10b47059f75855c8d04648e07aec91ce90ad6b7dcd682293dc0f4b2df51ad",
+        "indices/FR_formal_63f37d2beb75.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+      }
+    },
+    {
+      "run_id": "DE_DLinear_full_s2022_main_6eb11f7eac2a",
+      "dataset": "DE",
+      "model": "DLinear",
+      "seed": 2022,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/DE_DLinear_full_s2022_main_6eb11f7eac2a.npz",
+      "truth_file": "truth/DE_formal_cc7f4db59227.npz",
+      "index_file": "indices/DE_formal_cc7f4db59227.csv",
+      "original_pred_npy_sha256": "0d97f4cf13ddc3b747e6755b51c76c2785f1efd0fc8d2d65f0c3034a13bef001",
+      "original_true_npy_sha256": "cc7f4db59227556f9d1c4c30ed57f2d646dcd923c59c874ba35a1e19d92d0085",
+      "files_sha256": {
+        "predictions/DE_DLinear_full_s2022_main_6eb11f7eac2a.npz": "459b26949570b38ded23fab8e39dce80a402121060b29751ddd62367fb1cc494",
+        "truth/DE_formal_cc7f4db59227.npz": "cc671bf99e29af97914dc959c7f001b08841b0c19bd0a571506faf14c24edfad",
+        "indices/DE_formal_cc7f4db59227.csv": "6bf688537f2a6cda47ee076af77ba0eab366e6f2ffcd4f71ff08726ba525416d"
+      }
+    },
+    {
+      "run_id": "DE_iTransformer_full_s2022_main_faee9541cd8e",
+      "dataset": "DE",
+      "model": "iTransformer",
+      "seed": 2022,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/DE_iTransformer_full_s2022_main_faee9541cd8e.npz",
+      "truth_file": "truth/DE_formal_cc7f4db59227.npz",
+      "index_file": "indices/DE_formal_cc7f4db59227.csv",
+      "original_pred_npy_sha256": "faff9fbb2eae38bed10cb99a7c17bca9d47885abbef4c25535d494eeb2e6df4e",
+      "original_true_npy_sha256": "cc7f4db59227556f9d1c4c30ed57f2d646dcd923c59c874ba35a1e19d92d0085",
+      "files_sha256": {
+        "predictions/DE_iTransformer_full_s2022_main_faee9541cd8e.npz": "b5c572d52e888f0dcc803e4a618b5401e627c9b87cfac9a68c507ffda83d3cff",
+        "truth/DE_formal_cc7f4db59227.npz": "cc671bf99e29af97914dc959c7f001b08841b0c19bd0a571506faf14c24edfad",
+        "indices/DE_formal_cc7f4db59227.csv": "6bf688537f2a6cda47ee076af77ba0eab366e6f2ffcd4f71ff08726ba525416d"
+      }
+    },
+    {
+      "run_id": "DE_PatchTST_full_s2022_main_02a90e9c5c78",
+      "dataset": "DE",
+      "model": "PatchTST",
+      "seed": 2022,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/DE_PatchTST_full_s2022_main_02a90e9c5c78.npz",
+      "truth_file": "truth/DE_formal_cc7f4db59227.npz",
+      "index_file": "indices/DE_formal_cc7f4db59227.csv",
+      "original_pred_npy_sha256": "db7d9500000d48e2fced0a23eb645fe4f21002367c447f58c68d4db139abeb79",
+      "original_true_npy_sha256": "cc7f4db59227556f9d1c4c30ed57f2d646dcd923c59c874ba35a1e19d92d0085",
+      "files_sha256": {
+        "predictions/DE_PatchTST_full_s2022_main_02a90e9c5c78.npz": "dc614f4631c0520566b129231b64aa662fe926d5738bd039200fcd1655ed9bb5",
+        "truth/DE_formal_cc7f4db59227.npz": "cc671bf99e29af97914dc959c7f001b08841b0c19bd0a571506faf14c24edfad",
+        "indices/DE_formal_cc7f4db59227.csv": "6bf688537f2a6cda47ee076af77ba0eab366e6f2ffcd4f71ff08726ba525416d"
+      }
+    },
+    {
+      "run_id": "DE_TimeXer_full_s2022_main_0e5a72d105be",
+      "dataset": "DE",
+      "model": "TimeXer",
+      "seed": 2022,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/DE_TimeXer_full_s2022_main_0e5a72d105be.npz",
+      "truth_file": "truth/DE_formal_cc7f4db59227.npz",
+      "index_file": "indices/DE_formal_cc7f4db59227.csv",
+      "original_pred_npy_sha256": "8f2a651e8ea5c09b63ed8a4242895ad3426f4150a58e74b69003502a06303787",
+      "original_true_npy_sha256": "cc7f4db59227556f9d1c4c30ed57f2d646dcd923c59c874ba35a1e19d92d0085",
+      "files_sha256": {
+        "predictions/DE_TimeXer_full_s2022_main_0e5a72d105be.npz": "8b95b7e4ed31eaeeba68e3dd27bb6bbd20253bcd11de54a099cad14d83810847",
+        "truth/DE_formal_cc7f4db59227.npz": "cc671bf99e29af97914dc959c7f001b08841b0c19bd0a571506faf14c24edfad",
+        "indices/DE_formal_cc7f4db59227.csv": "6bf688537f2a6cda47ee076af77ba0eab366e6f2ffcd4f71ff08726ba525416d"
+      }
+    },
+    {
+      "run_id": "NP_DLinear_full_s2023_main_3088ac187e8c",
+      "dataset": "NP",
+      "model": "DLinear",
+      "seed": 2023,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/NP_DLinear_full_s2023_main_3088ac187e8c.npz",
+      "truth_file": "truth/NP_formal_0d65ac19ed13.npz",
+      "index_file": "indices/NP_formal_0d65ac19ed13.csv",
+      "original_pred_npy_sha256": "fd74296ce6a8c034f133a0141dfb69f921d04e4f37b7bd72b2482e13cbb2bc3f",
+      "original_true_npy_sha256": "0d65ac19ed13f7c7dca0bf67d159f19edc8b855275db4e0b02b520ca9f9ef813",
+      "files_sha256": {
+        "predictions/NP_DLinear_full_s2023_main_3088ac187e8c.npz": "bc5cf80b41bbea6b44d1b39b791301b9161d7d6490d6c124d220a3b10d41eae5",
+        "truth/NP_formal_0d65ac19ed13.npz": "86890c1475545fb6334401069a52656fd4cd38c5bf437c5c4d74bd6675baf90b",
+        "indices/NP_formal_0d65ac19ed13.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788"
+      }
+    },
+    {
+      "run_id": "NP_iTransformer_full_s2023_main_8d58fe4f8ae7",
+      "dataset": "NP",
+      "model": "iTransformer",
+      "seed": 2023,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/NP_iTransformer_full_s2023_main_8d58fe4f8ae7.npz",
+      "truth_file": "truth/NP_formal_0d65ac19ed13.npz",
+      "index_file": "indices/NP_formal_0d65ac19ed13.csv",
+      "original_pred_npy_sha256": "1d3a7f4733740892b948c869825a61be3a51cb92b1cffc64f967906aec5972ad",
+      "original_true_npy_sha256": "0d65ac19ed13f7c7dca0bf67d159f19edc8b855275db4e0b02b520ca9f9ef813",
+      "files_sha256": {
+        "predictions/NP_iTransformer_full_s2023_main_8d58fe4f8ae7.npz": "bdbfe4dda4b1bf19527dfe605be9c7c0e0a5a394dc846603234056f2be6054bb",
+        "truth/NP_formal_0d65ac19ed13.npz": "86890c1475545fb6334401069a52656fd4cd38c5bf437c5c4d74bd6675baf90b",
+        "indices/NP_formal_0d65ac19ed13.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788"
+      }
+    },
+    {
+      "run_id": "NP_PatchTST_full_s2023_main_386a2f16ca91",
+      "dataset": "NP",
+      "model": "PatchTST",
+      "seed": 2023,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/NP_PatchTST_full_s2023_main_386a2f16ca91.npz",
+      "truth_file": "truth/NP_formal_0d65ac19ed13.npz",
+      "index_file": "indices/NP_formal_0d65ac19ed13.csv",
+      "original_pred_npy_sha256": "f166098646a2c1340e6dbe4d329240702180a475eadbd169f9ee6b6a58f07659",
+      "original_true_npy_sha256": "0d65ac19ed13f7c7dca0bf67d159f19edc8b855275db4e0b02b520ca9f9ef813",
+      "files_sha256": {
+        "predictions/NP_PatchTST_full_s2023_main_386a2f16ca91.npz": "a547ca2b59acc966c1d9ee09d390f1d790f63794d065728b7c4475801e57e24c",
+        "truth/NP_formal_0d65ac19ed13.npz": "86890c1475545fb6334401069a52656fd4cd38c5bf437c5c4d74bd6675baf90b",
+        "indices/NP_formal_0d65ac19ed13.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788"
+      }
+    },
+    {
+      "run_id": "NP_TimeXer_full_s2023_main_9d91844637a2",
+      "dataset": "NP",
+      "model": "TimeXer",
+      "seed": 2023,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/NP_TimeXer_full_s2023_main_9d91844637a2.npz",
+      "truth_file": "truth/NP_formal_0d65ac19ed13.npz",
+      "index_file": "indices/NP_formal_0d65ac19ed13.csv",
+      "original_pred_npy_sha256": "542474928a54a66da8369a4ef6d437df046246f87a0bae8d6bf697118ea00f5c",
+      "original_true_npy_sha256": "0d65ac19ed13f7c7dca0bf67d159f19edc8b855275db4e0b02b520ca9f9ef813",
+      "files_sha256": {
+        "predictions/NP_TimeXer_full_s2023_main_9d91844637a2.npz": "609880c658a8aff5a7be895c2170a814c10431bb88ec271af962e6cbd65820f8",
+        "truth/NP_formal_0d65ac19ed13.npz": "86890c1475545fb6334401069a52656fd4cd38c5bf437c5c4d74bd6675baf90b",
+        "indices/NP_formal_0d65ac19ed13.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788"
+      }
+    },
+    {
+      "run_id": "PJM_DLinear_full_s2023_main_af8cf37a4b4d",
+      "dataset": "PJM",
+      "model": "DLinear",
+      "seed": 2023,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/PJM_DLinear_full_s2023_main_af8cf37a4b4d.npz",
+      "truth_file": "truth/PJM_formal_d5b8b1479c2d.npz",
+      "index_file": "indices/PJM_formal_d5b8b1479c2d.csv",
+      "original_pred_npy_sha256": "cd87cdd9554b89117c3b936161f731c2943d37a4ba8821b897afd57f3a25b41c",
+      "original_true_npy_sha256": "d5b8b1479c2d177d436e921265f7796abdf64f96f786f4f85d1a0d11b6aa826c",
+      "files_sha256": {
+        "predictions/PJM_DLinear_full_s2023_main_af8cf37a4b4d.npz": "e4156e28a18f87674d14b74c6bbae9da26ea63bd9dcff433deeb10548e4abd1d",
+        "truth/PJM_formal_d5b8b1479c2d.npz": "85e1859044162d58c4938b3b9588ce9ace3577a1242cce663ebc74f3f1fd6a8f",
+        "indices/PJM_formal_d5b8b1479c2d.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788"
+      }
+    },
+    {
+      "run_id": "PJM_iTransformer_full_s2023_main_689cad3280f0",
+      "dataset": "PJM",
+      "model": "iTransformer",
+      "seed": 2023,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/PJM_iTransformer_full_s2023_main_689cad3280f0.npz",
+      "truth_file": "truth/PJM_formal_d5b8b1479c2d.npz",
+      "index_file": "indices/PJM_formal_d5b8b1479c2d.csv",
+      "original_pred_npy_sha256": "cd36f14bf150bb517a29a37f855580e8ffe408565d55082b822afd47818bb871",
+      "original_true_npy_sha256": "d5b8b1479c2d177d436e921265f7796abdf64f96f786f4f85d1a0d11b6aa826c",
+      "files_sha256": {
+        "predictions/PJM_iTransformer_full_s2023_main_689cad3280f0.npz": "062ba703e89838875655bf3b1338ba7c81bffc79430c87de5e6b574e23039d4f",
+        "truth/PJM_formal_d5b8b1479c2d.npz": "85e1859044162d58c4938b3b9588ce9ace3577a1242cce663ebc74f3f1fd6a8f",
+        "indices/PJM_formal_d5b8b1479c2d.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788"
+      }
+    },
+    {
+      "run_id": "PJM_PatchTST_full_s2023_main_c1efaa8f8704",
+      "dataset": "PJM",
+      "model": "PatchTST",
+      "seed": 2023,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/PJM_PatchTST_full_s2023_main_c1efaa8f8704.npz",
+      "truth_file": "truth/PJM_formal_d5b8b1479c2d.npz",
+      "index_file": "indices/PJM_formal_d5b8b1479c2d.csv",
+      "original_pred_npy_sha256": "f1fa1b6ce847be462b09335de82875eadef85aac21dbbf0df785cf15fa0675c1",
+      "original_true_npy_sha256": "d5b8b1479c2d177d436e921265f7796abdf64f96f786f4f85d1a0d11b6aa826c",
+      "files_sha256": {
+        "predictions/PJM_PatchTST_full_s2023_main_c1efaa8f8704.npz": "f94ae1dcc0a04bdc25eb71938c5f118c712a7bc3dcc7886a9417ae86d75aeddb",
+        "truth/PJM_formal_d5b8b1479c2d.npz": "85e1859044162d58c4938b3b9588ce9ace3577a1242cce663ebc74f3f1fd6a8f",
+        "indices/PJM_formal_d5b8b1479c2d.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788"
+      }
+    },
+    {
+      "run_id": "PJM_TimeXer_full_s2023_main_de5623be4e2b",
+      "dataset": "PJM",
+      "model": "TimeXer",
+      "seed": 2023,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/PJM_TimeXer_full_s2023_main_de5623be4e2b.npz",
+      "truth_file": "truth/PJM_formal_d5b8b1479c2d.npz",
+      "index_file": "indices/PJM_formal_d5b8b1479c2d.csv",
+      "original_pred_npy_sha256": "e9bc7ed322dc510e1f7b9af8a014e49687b4759a81ae2fca1274cfa48277a4d3",
+      "original_true_npy_sha256": "d5b8b1479c2d177d436e921265f7796abdf64f96f786f4f85d1a0d11b6aa826c",
+      "files_sha256": {
+        "predictions/PJM_TimeXer_full_s2023_main_de5623be4e2b.npz": "08ec66ca98d291873f10c5258c1e3b1d71bdd052802c18198c6cd5d851035410",
+        "truth/PJM_formal_d5b8b1479c2d.npz": "85e1859044162d58c4938b3b9588ce9ace3577a1242cce663ebc74f3f1fd6a8f",
+        "indices/PJM_formal_d5b8b1479c2d.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788"
+      }
+    },
+    {
+      "run_id": "BE_DLinear_full_s2023_main_04e8414916d0",
+      "dataset": "BE",
+      "model": "DLinear",
+      "seed": 2023,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/BE_DLinear_full_s2023_main_04e8414916d0.npz",
+      "truth_file": "truth/BE_formal_186fbe99ca73.npz",
+      "index_file": "indices/BE_formal_186fbe99ca73.csv",
+      "original_pred_npy_sha256": "09a9454f3ea292abad2db5b188427bf5846a640369e4572e072a16be7a9f6632",
+      "original_true_npy_sha256": "186fbe99ca73dd1a609ad837a733e0c2f9cb16c8e597d59b7c1805c61cebea6f",
+      "files_sha256": {
+        "predictions/BE_DLinear_full_s2023_main_04e8414916d0.npz": "af66a5aa625eba10e43197f641c55be4378cdc25e85251a829184e62f6439014",
+        "truth/BE_formal_186fbe99ca73.npz": "c35ede95f34ac6f5a822fed4a434e8462ba6f63fc8dcf26fbef32eb9d504ab74",
+        "indices/BE_formal_186fbe99ca73.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+      }
+    },
+    {
+      "run_id": "BE_iTransformer_full_s2023_main_a98e46b8221d",
+      "dataset": "BE",
+      "model": "iTransformer",
+      "seed": 2023,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/BE_iTransformer_full_s2023_main_a98e46b8221d.npz",
+      "truth_file": "truth/BE_formal_186fbe99ca73.npz",
+      "index_file": "indices/BE_formal_186fbe99ca73.csv",
+      "original_pred_npy_sha256": "43f5178f63b84b1554a21964e9cb487ffe0d9b1f9c7b6fec6ded1e7176077bd9",
+      "original_true_npy_sha256": "186fbe99ca73dd1a609ad837a733e0c2f9cb16c8e597d59b7c1805c61cebea6f",
+      "files_sha256": {
+        "predictions/BE_iTransformer_full_s2023_main_a98e46b8221d.npz": "cdfde7848b9893463ae08c4eb6c17341e77757f7c4b44934ac34342b78726712",
+        "truth/BE_formal_186fbe99ca73.npz": "c35ede95f34ac6f5a822fed4a434e8462ba6f63fc8dcf26fbef32eb9d504ab74",
+        "indices/BE_formal_186fbe99ca73.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+      }
+    },
+    {
+      "run_id": "BE_PatchTST_full_s2023_main_839f4042cd19",
+      "dataset": "BE",
+      "model": "PatchTST",
+      "seed": 2023,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/BE_PatchTST_full_s2023_main_839f4042cd19.npz",
+      "truth_file": "truth/BE_formal_186fbe99ca73.npz",
+      "index_file": "indices/BE_formal_186fbe99ca73.csv",
+      "original_pred_npy_sha256": "806416ab5b3a270d7b2f9600b7fe51a5835d09edd7acdf6cf885ea221b3b6ee7",
+      "original_true_npy_sha256": "186fbe99ca73dd1a609ad837a733e0c2f9cb16c8e597d59b7c1805c61cebea6f",
+      "files_sha256": {
+        "predictions/BE_PatchTST_full_s2023_main_839f4042cd19.npz": "15bfdef160922cbb6362f63e3bd8907c902daae921b178489f19d01f12c24034",
+        "truth/BE_formal_186fbe99ca73.npz": "c35ede95f34ac6f5a822fed4a434e8462ba6f63fc8dcf26fbef32eb9d504ab74",
+        "indices/BE_formal_186fbe99ca73.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+      }
+    },
+    {
+      "run_id": "BE_TimeXer_full_s2023_main_53bcf851649f",
+      "dataset": "BE",
+      "model": "TimeXer",
+      "seed": 2023,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/BE_TimeXer_full_s2023_main_53bcf851649f.npz",
+      "truth_file": "truth/BE_formal_186fbe99ca73.npz",
+      "index_file": "indices/BE_formal_186fbe99ca73.csv",
+      "original_pred_npy_sha256": "9ce97b9c17f7037b5f5bb318277b8033b68e2b7c8135ed2371bb197f18fd9060",
+      "original_true_npy_sha256": "186fbe99ca73dd1a609ad837a733e0c2f9cb16c8e597d59b7c1805c61cebea6f",
+      "files_sha256": {
+        "predictions/BE_TimeXer_full_s2023_main_53bcf851649f.npz": "7847d2f5a4379886bd264bfe8936c04964518e845620f96e479aefd6fd43cd84",
+        "truth/BE_formal_186fbe99ca73.npz": "c35ede95f34ac6f5a822fed4a434e8462ba6f63fc8dcf26fbef32eb9d504ab74",
+        "indices/BE_formal_186fbe99ca73.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+      }
+    },
+    {
+      "run_id": "FR_DLinear_full_s2023_main_5b8cf1ad1845",
+      "dataset": "FR",
+      "model": "DLinear",
+      "seed": 2023,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/FR_DLinear_full_s2023_main_5b8cf1ad1845.npz",
+      "truth_file": "truth/FR_formal_63f37d2beb75.npz",
+      "index_file": "indices/FR_formal_63f37d2beb75.csv",
+      "original_pred_npy_sha256": "ec919c856eb19d8cc4501d6c4af213dfa081fc6cf7bd63bec049d56e578db439",
+      "original_true_npy_sha256": "63f37d2beb75188c1dd080f314e5e16b36b0e1d4ae9e8eff6732c26c299b3ecc",
+      "files_sha256": {
+        "predictions/FR_DLinear_full_s2023_main_5b8cf1ad1845.npz": "bc7b0659be8a02ffb4900711d732b4d0ae5bcc156fd8172f42c010b98cfe36e1",
+        "truth/FR_formal_63f37d2beb75.npz": "16e10b47059f75855c8d04648e07aec91ce90ad6b7dcd682293dc0f4b2df51ad",
+        "indices/FR_formal_63f37d2beb75.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+      }
+    },
+    {
+      "run_id": "FR_iTransformer_full_s2023_main_0c00a35428b0",
+      "dataset": "FR",
+      "model": "iTransformer",
+      "seed": 2023,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/FR_iTransformer_full_s2023_main_0c00a35428b0.npz",
+      "truth_file": "truth/FR_formal_63f37d2beb75.npz",
+      "index_file": "indices/FR_formal_63f37d2beb75.csv",
+      "original_pred_npy_sha256": "e0e149bbb5a9d6897832f26d1d790eaff50cc97e3c934e782a2b17fb998fbd32",
+      "original_true_npy_sha256": "63f37d2beb75188c1dd080f314e5e16b36b0e1d4ae9e8eff6732c26c299b3ecc",
+      "files_sha256": {
+        "predictions/FR_iTransformer_full_s2023_main_0c00a35428b0.npz": "d099115885f4dad6586593b409e3d7fc82fb3e621d45f684cf3d2f50f8545763",
+        "truth/FR_formal_63f37d2beb75.npz": "16e10b47059f75855c8d04648e07aec91ce90ad6b7dcd682293dc0f4b2df51ad",
+        "indices/FR_formal_63f37d2beb75.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+      }
+    },
+    {
+      "run_id": "FR_PatchTST_full_s2023_main_6a4309c11a2c",
+      "dataset": "FR",
+      "model": "PatchTST",
+      "seed": 2023,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/FR_PatchTST_full_s2023_main_6a4309c11a2c.npz",
+      "truth_file": "truth/FR_formal_63f37d2beb75.npz",
+      "index_file": "indices/FR_formal_63f37d2beb75.csv",
+      "original_pred_npy_sha256": "63792c730df79ad44dc561b82ab77c35867a0539b580988916a9b12ea1420c0c",
+      "original_true_npy_sha256": "63f37d2beb75188c1dd080f314e5e16b36b0e1d4ae9e8eff6732c26c299b3ecc",
+      "files_sha256": {
+        "predictions/FR_PatchTST_full_s2023_main_6a4309c11a2c.npz": "7c268c9e7e6d0744441eb5166934294c623077dec52db251df635457e9b7c913",
+        "truth/FR_formal_63f37d2beb75.npz": "16e10b47059f75855c8d04648e07aec91ce90ad6b7dcd682293dc0f4b2df51ad",
+        "indices/FR_formal_63f37d2beb75.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+      }
+    },
+    {
+      "run_id": "FR_TimeXer_full_s2023_main_24a888a01039",
+      "dataset": "FR",
+      "model": "TimeXer",
+      "seed": 2023,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/FR_TimeXer_full_s2023_main_24a888a01039.npz",
+      "truth_file": "truth/FR_formal_63f37d2beb75.npz",
+      "index_file": "indices/FR_formal_63f37d2beb75.csv",
+      "original_pred_npy_sha256": "c22aca9f15308c10e70c6cd4d85e51109a17e4b28bb8decb3a0a700a469f7d6e",
+      "original_true_npy_sha256": "63f37d2beb75188c1dd080f314e5e16b36b0e1d4ae9e8eff6732c26c299b3ecc",
+      "files_sha256": {
+        "predictions/FR_TimeXer_full_s2023_main_24a888a01039.npz": "b18bbdd7890a07b9ecfe1b6cd1e5e6380e461a90ebaad9b9927579398d009bc1",
+        "truth/FR_formal_63f37d2beb75.npz": "16e10b47059f75855c8d04648e07aec91ce90ad6b7dcd682293dc0f4b2df51ad",
+        "indices/FR_formal_63f37d2beb75.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+      }
+    },
+    {
+      "run_id": "DE_DLinear_full_s2023_main_de35eac063b3",
+      "dataset": "DE",
+      "model": "DLinear",
+      "seed": 2023,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/DE_DLinear_full_s2023_main_de35eac063b3.npz",
+      "truth_file": "truth/DE_formal_cc7f4db59227.npz",
+      "index_file": "indices/DE_formal_cc7f4db59227.csv",
+      "original_pred_npy_sha256": "0bf8935917ef047b4ccae03fb3d13c8aac5aacc1d4518137743145368ec188c2",
+      "original_true_npy_sha256": "cc7f4db59227556f9d1c4c30ed57f2d646dcd923c59c874ba35a1e19d92d0085",
+      "files_sha256": {
+        "predictions/DE_DLinear_full_s2023_main_de35eac063b3.npz": "6e3f59e621805ae2b68d82a1d28907cf62c0a8b3037e568c0c83d1bd24447945",
+        "truth/DE_formal_cc7f4db59227.npz": "cc671bf99e29af97914dc959c7f001b08841b0c19bd0a571506faf14c24edfad",
+        "indices/DE_formal_cc7f4db59227.csv": "6bf688537f2a6cda47ee076af77ba0eab366e6f2ffcd4f71ff08726ba525416d"
+      }
+    },
+    {
+      "run_id": "DE_iTransformer_full_s2023_main_6015d07f4034",
+      "dataset": "DE",
+      "model": "iTransformer",
+      "seed": 2023,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/DE_iTransformer_full_s2023_main_6015d07f4034.npz",
+      "truth_file": "truth/DE_formal_cc7f4db59227.npz",
+      "index_file": "indices/DE_formal_cc7f4db59227.csv",
+      "original_pred_npy_sha256": "20c7f341d982fa5b5566fd6e0ce700e1311f135a4c0465855657c9975216118c",
+      "original_true_npy_sha256": "cc7f4db59227556f9d1c4c30ed57f2d646dcd923c59c874ba35a1e19d92d0085",
+      "files_sha256": {
+        "predictions/DE_iTransformer_full_s2023_main_6015d07f4034.npz": "e72a7c5359b40d38c5193c5dccbb0c1c7a11c931b4712e1e9f6ccdf010dd715e",
+        "truth/DE_formal_cc7f4db59227.npz": "cc671bf99e29af97914dc959c7f001b08841b0c19bd0a571506faf14c24edfad",
+        "indices/DE_formal_cc7f4db59227.csv": "6bf688537f2a6cda47ee076af77ba0eab366e6f2ffcd4f71ff08726ba525416d"
+      }
+    },
+    {
+      "run_id": "DE_PatchTST_full_s2023_main_0b66a9b7fbda",
+      "dataset": "DE",
+      "model": "PatchTST",
+      "seed": 2023,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/DE_PatchTST_full_s2023_main_0b66a9b7fbda.npz",
+      "truth_file": "truth/DE_formal_cc7f4db59227.npz",
+      "index_file": "indices/DE_formal_cc7f4db59227.csv",
+      "original_pred_npy_sha256": "7f82f8406c87d05454f44f256f87ed9f4ebde211b882fe4b9264c9464aad0401",
+      "original_true_npy_sha256": "cc7f4db59227556f9d1c4c30ed57f2d646dcd923c59c874ba35a1e19d92d0085",
+      "files_sha256": {
+        "predictions/DE_PatchTST_full_s2023_main_0b66a9b7fbda.npz": "14357d08414d7423ed0b2bf06feeb14350ac43c24f1ec797b1b750bebbf0ece3",
+        "truth/DE_formal_cc7f4db59227.npz": "cc671bf99e29af97914dc959c7f001b08841b0c19bd0a571506faf14c24edfad",
+        "indices/DE_formal_cc7f4db59227.csv": "6bf688537f2a6cda47ee076af77ba0eab366e6f2ffcd4f71ff08726ba525416d"
+      }
+    },
+    {
+      "run_id": "DE_TimeXer_full_s2023_main_327df5406f1b",
+      "dataset": "DE",
+      "model": "TimeXer",
+      "seed": 2023,
+      "suite": "main",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/DE_TimeXer_full_s2023_main_327df5406f1b.npz",
+      "truth_file": "truth/DE_formal_cc7f4db59227.npz",
+      "index_file": "indices/DE_formal_cc7f4db59227.csv",
+      "original_pred_npy_sha256": "c3b4b0571746bd2e65b8ec953f0a868ee4d4390b17a4275ef9b2403232eeab7b",
+      "original_true_npy_sha256": "cc7f4db59227556f9d1c4c30ed57f2d646dcd923c59c874ba35a1e19d92d0085",
+      "files_sha256": {
+        "predictions/DE_TimeXer_full_s2023_main_327df5406f1b.npz": "ed5c9a8c164ae48cecc5eed80d34890a3f0add391e24617ba557d8656b30601d",
+        "truth/DE_formal_cc7f4db59227.npz": "cc671bf99e29af97914dc959c7f001b08841b0c19bd0a571506faf14c24edfad",
+        "indices/DE_formal_cc7f4db59227.csv": "6bf688537f2a6cda47ee076af77ba0eab366e6f2ffcd4f71ff08726ba525416d"
+      }
+    },
+    {
+      "run_id": "NP_TimeXer_zero_exogenous_s2021_ablation_ceb839f283ae",
+      "dataset": "NP",
+      "model": "TimeXer",
+      "seed": 2021,
+      "suite": "ablation",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/NP_TimeXer_zero_exogenous_s2021_ablation_ceb839f283ae.npz",
+      "truth_file": "truth/NP_formal_0d65ac19ed13.npz",
+      "index_file": "indices/NP_formal_0d65ac19ed13.csv",
+      "original_pred_npy_sha256": "14e05471600eeff34f4c414ba0acba926a7f59a9cb4f0e4161561ed9240e9883",
+      "original_true_npy_sha256": "0d65ac19ed13f7c7dca0bf67d159f19edc8b855275db4e0b02b520ca9f9ef813",
+      "files_sha256": {
+        "predictions/NP_TimeXer_zero_exogenous_s2021_ablation_ceb839f283ae.npz": "1b48e19c0d26e1016c3d15c483687ec6a34541d68a1ca6691bc4a2a7692fd034",
+        "truth/NP_formal_0d65ac19ed13.npz": "86890c1475545fb6334401069a52656fd4cd38c5bf437c5c4d74bd6675baf90b",
+        "indices/NP_formal_0d65ac19ed13.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788"
+      }
+    },
+    {
+      "run_id": "NP_TimeXer_random_exogenous_s2021_ablation_7658f7cb49b4",
+      "dataset": "NP",
+      "model": "TimeXer",
+      "seed": 2021,
+      "suite": "ablation",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/NP_TimeXer_random_exogenous_s2021_ablation_7658f7cb49b4.npz",
+      "truth_file": "truth/NP_formal_0d65ac19ed13.npz",
+      "index_file": "indices/NP_formal_0d65ac19ed13.csv",
+      "original_pred_npy_sha256": "d0e7a949babc5d3eb92fea6a432f3c594bf811dc9ec187cc300d7afd8a9be6bd",
+      "original_true_npy_sha256": "0d65ac19ed13f7c7dca0bf67d159f19edc8b855275db4e0b02b520ca9f9ef813",
+      "files_sha256": {
+        "predictions/NP_TimeXer_random_exogenous_s2021_ablation_7658f7cb49b4.npz": "e77cf8d2bbcac3b94588a4e2093dc96d059af0fead172cba2940393c973fe353",
+        "truth/NP_formal_0d65ac19ed13.npz": "86890c1475545fb6334401069a52656fd4cd38c5bf437c5c4d74bd6675baf90b",
+        "indices/NP_formal_0d65ac19ed13.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788"
+      }
+    },
+    {
+      "run_id": "NP_TimeXer_add_fusion_s2021_ablation_3a094d963e18",
+      "dataset": "NP",
+      "model": "TimeXer",
+      "seed": 2021,
+      "suite": "ablation",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/NP_TimeXer_add_fusion_s2021_ablation_3a094d963e18.npz",
+      "truth_file": "truth/NP_formal_0d65ac19ed13.npz",
+      "index_file": "indices/NP_formal_0d65ac19ed13.csv",
+      "original_pred_npy_sha256": "ba3d09963cfe63f4814dbb4baacec553ddcbb2f374a73183f2203bf79e91ffd1",
+      "original_true_npy_sha256": "0d65ac19ed13f7c7dca0bf67d159f19edc8b855275db4e0b02b520ca9f9ef813",
+      "files_sha256": {
+        "predictions/NP_TimeXer_add_fusion_s2021_ablation_3a094d963e18.npz": "7bdc56b562bdb45e26d0ac0b8bdc754c16c66b859215003ec222631be62b6005",
+        "truth/NP_formal_0d65ac19ed13.npz": "86890c1475545fb6334401069a52656fd4cd38c5bf437c5c4d74bd6675baf90b",
+        "indices/NP_formal_0d65ac19ed13.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788"
+      }
+    },
+    {
+      "run_id": "BE_TimeXer_zero_exogenous_s2021_ablation_afa4cc3e340c",
+      "dataset": "BE",
+      "model": "TimeXer",
+      "seed": 2021,
+      "suite": "ablation",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/BE_TimeXer_zero_exogenous_s2021_ablation_afa4cc3e340c.npz",
+      "truth_file": "truth/BE_formal_186fbe99ca73.npz",
+      "index_file": "indices/BE_formal_186fbe99ca73.csv",
+      "original_pred_npy_sha256": "21eace3fdec4398e0dbf03a8319ea92c9d8ced57a1b1ec08ece081bc7a433b71",
+      "original_true_npy_sha256": "186fbe99ca73dd1a609ad837a733e0c2f9cb16c8e597d59b7c1805c61cebea6f",
+      "files_sha256": {
+        "predictions/BE_TimeXer_zero_exogenous_s2021_ablation_afa4cc3e340c.npz": "023a9195530c2c3c7c96990ad5069661c26184c61857d037179efbb9809a8d27",
+        "truth/BE_formal_186fbe99ca73.npz": "c35ede95f34ac6f5a822fed4a434e8462ba6f63fc8dcf26fbef32eb9d504ab74",
+        "indices/BE_formal_186fbe99ca73.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+      }
+    },
+    {
+      "run_id": "BE_TimeXer_random_exogenous_s2021_ablation_4c9a4ac791e4",
+      "dataset": "BE",
+      "model": "TimeXer",
+      "seed": 2021,
+      "suite": "ablation",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/BE_TimeXer_random_exogenous_s2021_ablation_4c9a4ac791e4.npz",
+      "truth_file": "truth/BE_formal_186fbe99ca73.npz",
+      "index_file": "indices/BE_formal_186fbe99ca73.csv",
+      "original_pred_npy_sha256": "86a7a8a0148df49f7a79b8f00f53b488831309db1bd91782f1276057a8c1e356",
+      "original_true_npy_sha256": "186fbe99ca73dd1a609ad837a733e0c2f9cb16c8e597d59b7c1805c61cebea6f",
+      "files_sha256": {
+        "predictions/BE_TimeXer_random_exogenous_s2021_ablation_4c9a4ac791e4.npz": "3dca812fbef6563d56fbf3354692c6f752c4854e5dfdce3f0e9f73eab5ff30f1",
+        "truth/BE_formal_186fbe99ca73.npz": "c35ede95f34ac6f5a822fed4a434e8462ba6f63fc8dcf26fbef32eb9d504ab74",
+        "indices/BE_formal_186fbe99ca73.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+      }
+    },
+    {
+      "run_id": "BE_TimeXer_add_fusion_s2021_ablation_832a8a0b08ee",
+      "dataset": "BE",
+      "model": "TimeXer",
+      "seed": 2021,
+      "suite": "ablation",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/BE_TimeXer_add_fusion_s2021_ablation_832a8a0b08ee.npz",
+      "truth_file": "truth/BE_formal_186fbe99ca73.npz",
+      "index_file": "indices/BE_formal_186fbe99ca73.csv",
+      "original_pred_npy_sha256": "22e58cbb4f5200fd99846c8778e08b31fa2022ef61d9736bef0b48458148494e",
+      "original_true_npy_sha256": "186fbe99ca73dd1a609ad837a733e0c2f9cb16c8e597d59b7c1805c61cebea6f",
+      "files_sha256": {
+        "predictions/BE_TimeXer_add_fusion_s2021_ablation_832a8a0b08ee.npz": "198a057fce38cd10756a540334e6609406bab182ec12853d5e33b6e5bdf79e08",
+        "truth/BE_formal_186fbe99ca73.npz": "c35ede95f34ac6f5a822fed4a434e8462ba6f63fc8dcf26fbef32eb9d504ab74",
+        "indices/BE_formal_186fbe99ca73.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+      }
+    },
+    {
+      "run_id": "NP_TimeXer_zero_exogenous_s2022_ablation_774ca0ea43ad",
+      "dataset": "NP",
+      "model": "TimeXer",
+      "seed": 2022,
+      "suite": "ablation",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/NP_TimeXer_zero_exogenous_s2022_ablation_774ca0ea43ad.npz",
+      "truth_file": "truth/NP_formal_0d65ac19ed13.npz",
+      "index_file": "indices/NP_formal_0d65ac19ed13.csv",
+      "original_pred_npy_sha256": "663f5406a804e229fd60dde70f6167ee67f3eff09e9be10b2f63e3418329d11a",
+      "original_true_npy_sha256": "0d65ac19ed13f7c7dca0bf67d159f19edc8b855275db4e0b02b520ca9f9ef813",
+      "files_sha256": {
+        "predictions/NP_TimeXer_zero_exogenous_s2022_ablation_774ca0ea43ad.npz": "09bd32781b1d307424fdd8c2beb5d5aea4e8c01996bde36bc70b771bffe0e022",
+        "truth/NP_formal_0d65ac19ed13.npz": "86890c1475545fb6334401069a52656fd4cd38c5bf437c5c4d74bd6675baf90b",
+        "indices/NP_formal_0d65ac19ed13.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788"
+      }
+    },
+    {
+      "run_id": "NP_TimeXer_random_exogenous_s2022_ablation_25117baabc5d",
+      "dataset": "NP",
+      "model": "TimeXer",
+      "seed": 2022,
+      "suite": "ablation",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/NP_TimeXer_random_exogenous_s2022_ablation_25117baabc5d.npz",
+      "truth_file": "truth/NP_formal_0d65ac19ed13.npz",
+      "index_file": "indices/NP_formal_0d65ac19ed13.csv",
+      "original_pred_npy_sha256": "64a69ede3f679d65be84384c3f8bd37374ea159b4cb8e6806b47ddbd9df7b90b",
+      "original_true_npy_sha256": "0d65ac19ed13f7c7dca0bf67d159f19edc8b855275db4e0b02b520ca9f9ef813",
+      "files_sha256": {
+        "predictions/NP_TimeXer_random_exogenous_s2022_ablation_25117baabc5d.npz": "bba965771dc9304559fb7b49c9e6da31099bbc4a1ae2aeed18c5a821852a07af",
+        "truth/NP_formal_0d65ac19ed13.npz": "86890c1475545fb6334401069a52656fd4cd38c5bf437c5c4d74bd6675baf90b",
+        "indices/NP_formal_0d65ac19ed13.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788"
+      }
+    },
+    {
+      "run_id": "NP_TimeXer_add_fusion_s2022_ablation_297c83ee7c0f",
+      "dataset": "NP",
+      "model": "TimeXer",
+      "seed": 2022,
+      "suite": "ablation",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/NP_TimeXer_add_fusion_s2022_ablation_297c83ee7c0f.npz",
+      "truth_file": "truth/NP_formal_0d65ac19ed13.npz",
+      "index_file": "indices/NP_formal_0d65ac19ed13.csv",
+      "original_pred_npy_sha256": "a5d18be6ef794857b58e9a3f7c86431b3fadbca25f9694c659b3e718424fc204",
+      "original_true_npy_sha256": "0d65ac19ed13f7c7dca0bf67d159f19edc8b855275db4e0b02b520ca9f9ef813",
+      "files_sha256": {
+        "predictions/NP_TimeXer_add_fusion_s2022_ablation_297c83ee7c0f.npz": "d7126941046e9251559ec5e4ffd02b6041a5874e086a0daa799464ac8ee3a180",
+        "truth/NP_formal_0d65ac19ed13.npz": "86890c1475545fb6334401069a52656fd4cd38c5bf437c5c4d74bd6675baf90b",
+        "indices/NP_formal_0d65ac19ed13.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788"
+      }
+    },
+    {
+      "run_id": "BE_TimeXer_zero_exogenous_s2022_ablation_f12314f31251",
+      "dataset": "BE",
+      "model": "TimeXer",
+      "seed": 2022,
+      "suite": "ablation",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/BE_TimeXer_zero_exogenous_s2022_ablation_f12314f31251.npz",
+      "truth_file": "truth/BE_formal_186fbe99ca73.npz",
+      "index_file": "indices/BE_formal_186fbe99ca73.csv",
+      "original_pred_npy_sha256": "7a96325178b890e5e8dc6a168c05e3afd130441cc5a2fc986ef7f415c47ee103",
+      "original_true_npy_sha256": "186fbe99ca73dd1a609ad837a733e0c2f9cb16c8e597d59b7c1805c61cebea6f",
+      "files_sha256": {
+        "predictions/BE_TimeXer_zero_exogenous_s2022_ablation_f12314f31251.npz": "02404d0ea940fd756aeb5e7306dd74de82a0e5c839f47fed496074c94a5889c5",
+        "truth/BE_formal_186fbe99ca73.npz": "c35ede95f34ac6f5a822fed4a434e8462ba6f63fc8dcf26fbef32eb9d504ab74",
+        "indices/BE_formal_186fbe99ca73.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+      }
+    },
+    {
+      "run_id": "BE_TimeXer_random_exogenous_s2022_ablation_dc404fe54158",
+      "dataset": "BE",
+      "model": "TimeXer",
+      "seed": 2022,
+      "suite": "ablation",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/BE_TimeXer_random_exogenous_s2022_ablation_dc404fe54158.npz",
+      "truth_file": "truth/BE_formal_186fbe99ca73.npz",
+      "index_file": "indices/BE_formal_186fbe99ca73.csv",
+      "original_pred_npy_sha256": "360455902314d3e7f4235f1202ac293fdafb7cd38b44aaf0648e21df33966e65",
+      "original_true_npy_sha256": "186fbe99ca73dd1a609ad837a733e0c2f9cb16c8e597d59b7c1805c61cebea6f",
+      "files_sha256": {
+        "predictions/BE_TimeXer_random_exogenous_s2022_ablation_dc404fe54158.npz": "fc1d565c1c6b9685728b0d658a291fc5a8420d7b3b09c44c43272871cc1badf7",
+        "truth/BE_formal_186fbe99ca73.npz": "c35ede95f34ac6f5a822fed4a434e8462ba6f63fc8dcf26fbef32eb9d504ab74",
+        "indices/BE_formal_186fbe99ca73.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+      }
+    },
+    {
+      "run_id": "BE_TimeXer_add_fusion_s2022_ablation_e6a9b7300a1e",
+      "dataset": "BE",
+      "model": "TimeXer",
+      "seed": 2022,
+      "suite": "ablation",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/BE_TimeXer_add_fusion_s2022_ablation_e6a9b7300a1e.npz",
+      "truth_file": "truth/BE_formal_186fbe99ca73.npz",
+      "index_file": "indices/BE_formal_186fbe99ca73.csv",
+      "original_pred_npy_sha256": "2e39cbe91baf0d3c2bcafb9d508fbbc0fe74b50843fb0ddf39c2210f64aad43f",
+      "original_true_npy_sha256": "186fbe99ca73dd1a609ad837a733e0c2f9cb16c8e597d59b7c1805c61cebea6f",
+      "files_sha256": {
+        "predictions/BE_TimeXer_add_fusion_s2022_ablation_e6a9b7300a1e.npz": "7446a6462d7abbd6887894960dfe640e4ec98025f840dd9c0b45070c1dd9c1a1",
+        "truth/BE_formal_186fbe99ca73.npz": "c35ede95f34ac6f5a822fed4a434e8462ba6f63fc8dcf26fbef32eb9d504ab74",
+        "indices/BE_formal_186fbe99ca73.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+      }
+    },
+    {
+      "run_id": "NP_TimeXer_zero_exogenous_s2023_ablation_e95b9abfdd26",
+      "dataset": "NP",
+      "model": "TimeXer",
+      "seed": 2023,
+      "suite": "ablation",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/NP_TimeXer_zero_exogenous_s2023_ablation_e95b9abfdd26.npz",
+      "truth_file": "truth/NP_formal_0d65ac19ed13.npz",
+      "index_file": "indices/NP_formal_0d65ac19ed13.csv",
+      "original_pred_npy_sha256": "15920a8f44f3e773ef50e3d016380d6039abcae200adb0ef613e0e397500f2d0",
+      "original_true_npy_sha256": "0d65ac19ed13f7c7dca0bf67d159f19edc8b855275db4e0b02b520ca9f9ef813",
+      "files_sha256": {
+        "predictions/NP_TimeXer_zero_exogenous_s2023_ablation_e95b9abfdd26.npz": "aa303e82c3335ffd451468cc9970633148702feb27101e8fd680da7f8ead70a0",
+        "truth/NP_formal_0d65ac19ed13.npz": "86890c1475545fb6334401069a52656fd4cd38c5bf437c5c4d74bd6675baf90b",
+        "indices/NP_formal_0d65ac19ed13.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788"
+      }
+    },
+    {
+      "run_id": "NP_TimeXer_random_exogenous_s2023_ablation_09f38fd3c9f1",
+      "dataset": "NP",
+      "model": "TimeXer",
+      "seed": 2023,
+      "suite": "ablation",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/NP_TimeXer_random_exogenous_s2023_ablation_09f38fd3c9f1.npz",
+      "truth_file": "truth/NP_formal_0d65ac19ed13.npz",
+      "index_file": "indices/NP_formal_0d65ac19ed13.csv",
+      "original_pred_npy_sha256": "bb2343d95ebc71d3a9575c19783617c660d101cf5d683c469fecbb76fffb681c",
+      "original_true_npy_sha256": "0d65ac19ed13f7c7dca0bf67d159f19edc8b855275db4e0b02b520ca9f9ef813",
+      "files_sha256": {
+        "predictions/NP_TimeXer_random_exogenous_s2023_ablation_09f38fd3c9f1.npz": "62e68ae8599c1216e4987a604b65abb1704ef73697f81303c9a022b5ca0a7979",
+        "truth/NP_formal_0d65ac19ed13.npz": "86890c1475545fb6334401069a52656fd4cd38c5bf437c5c4d74bd6675baf90b",
+        "indices/NP_formal_0d65ac19ed13.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788"
+      }
+    },
+    {
+      "run_id": "NP_TimeXer_add_fusion_s2023_ablation_a56375d9c00e",
+      "dataset": "NP",
+      "model": "TimeXer",
+      "seed": 2023,
+      "suite": "ablation",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/NP_TimeXer_add_fusion_s2023_ablation_a56375d9c00e.npz",
+      "truth_file": "truth/NP_formal_0d65ac19ed13.npz",
+      "index_file": "indices/NP_formal_0d65ac19ed13.csv",
+      "original_pred_npy_sha256": "feb3ee835d2b36760cba771651caeaf9ec450e80c9eb7797c288c1dbb5e1c6d2",
+      "original_true_npy_sha256": "0d65ac19ed13f7c7dca0bf67d159f19edc8b855275db4e0b02b520ca9f9ef813",
+      "files_sha256": {
+        "predictions/NP_TimeXer_add_fusion_s2023_ablation_a56375d9c00e.npz": "7f0cd45c1f3b5933f533d7665d10a4d749e1fca01b4aeafbe4ef282ea5f5cb01",
+        "truth/NP_formal_0d65ac19ed13.npz": "86890c1475545fb6334401069a52656fd4cd38c5bf437c5c4d74bd6675baf90b",
+        "indices/NP_formal_0d65ac19ed13.csv": "f84dfcda5c36e9868083e71f0d76ada3841303a06223e6ccc24382648a354788"
+      }
+    },
+    {
+      "run_id": "BE_TimeXer_zero_exogenous_s2023_ablation_859ac7d9f276",
+      "dataset": "BE",
+      "model": "TimeXer",
+      "seed": 2023,
+      "suite": "ablation",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/BE_TimeXer_zero_exogenous_s2023_ablation_859ac7d9f276.npz",
+      "truth_file": "truth/BE_formal_186fbe99ca73.npz",
+      "index_file": "indices/BE_formal_186fbe99ca73.csv",
+      "original_pred_npy_sha256": "e63d6ded72f4766971e94932d6db49cf9c0521e31003948cff37251343f90851",
+      "original_true_npy_sha256": "186fbe99ca73dd1a609ad837a733e0c2f9cb16c8e597d59b7c1805c61cebea6f",
+      "files_sha256": {
+        "predictions/BE_TimeXer_zero_exogenous_s2023_ablation_859ac7d9f276.npz": "c7c68954b0e005434443c3cd44febef1b668ab1e5b669779bed3b709e5125c4f",
+        "truth/BE_formal_186fbe99ca73.npz": "c35ede95f34ac6f5a822fed4a434e8462ba6f63fc8dcf26fbef32eb9d504ab74",
+        "indices/BE_formal_186fbe99ca73.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+      }
+    },
+    {
+      "run_id": "BE_TimeXer_random_exogenous_s2023_ablation_3fe890d4ffff",
+      "dataset": "BE",
+      "model": "TimeXer",
+      "seed": 2023,
+      "suite": "ablation",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/BE_TimeXer_random_exogenous_s2023_ablation_3fe890d4ffff.npz",
+      "truth_file": "truth/BE_formal_186fbe99ca73.npz",
+      "index_file": "indices/BE_formal_186fbe99ca73.csv",
+      "original_pred_npy_sha256": "56b5c0b026e6fd4b7455ef658719e8d3c75c60d5f688db6f701af783b7e64e3e",
+      "original_true_npy_sha256": "186fbe99ca73dd1a609ad837a733e0c2f9cb16c8e597d59b7c1805c61cebea6f",
+      "files_sha256": {
+        "predictions/BE_TimeXer_random_exogenous_s2023_ablation_3fe890d4ffff.npz": "2be64f0fdb673bb1c04cbf2de075930be2f9883b997a3867c9caa97aa00142e3",
+        "truth/BE_formal_186fbe99ca73.npz": "c35ede95f34ac6f5a822fed4a434e8462ba6f63fc8dcf26fbef32eb9d504ab74",
+        "indices/BE_formal_186fbe99ca73.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+      }
+    },
+    {
+      "run_id": "BE_TimeXer_add_fusion_s2023_ablation_93fbdfaff7a2",
+      "dataset": "BE",
+      "model": "TimeXer",
+      "seed": 2023,
+      "suite": "ablation",
+      "shape": [
+        10460,
+        24,
+        1
+      ],
+      "prediction_file": "predictions/BE_TimeXer_add_fusion_s2023_ablation_93fbdfaff7a2.npz",
+      "truth_file": "truth/BE_formal_186fbe99ca73.npz",
+      "index_file": "indices/BE_formal_186fbe99ca73.csv",
+      "original_pred_npy_sha256": "5e49db6de29b8e39efc8d67a6adb14d23e77b4c93588eee4e36e63d64582877b",
+      "original_true_npy_sha256": "186fbe99ca73dd1a609ad837a733e0c2f9cb16c8e597d59b7c1805c61cebea6f",
+      "files_sha256": {
+        "predictions/BE_TimeXer_add_fusion_s2023_ablation_93fbdfaff7a2.npz": "85b5383be2c89bc2b58966fc42c1c00a72956cd1a1fe69959e4f0b19d87ac347",
+        "truth/BE_formal_186fbe99ca73.npz": "c35ede95f34ac6f5a822fed4a434e8462ba6f63fc8dcf26fbef32eb9d504ab74",
+        "indices/BE_formal_186fbe99ca73.csv": "ca943b43539651b72c984799b60b9ad100face5c3ba1c428da44245706cb1717"
+      }
+    }
+  ],
+  "new_training_runs": 0
+}

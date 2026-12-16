@@ -1,0 +1,17 @@
+{
+  "dataset": "PJM",
+  "mean_single_mse": 0.09679043577359847,
+  "ensemble_mse": 0.09251816821615133,
+  "mse_improvement_pct": 4.413935657279566,
+  "mean_single_mae": 0.19476240449869686,
+  "ensemble_mae": 0.19069060487081316,
+  "mae_improvement_pct": 2.0906497012933256,
+  "validation_selected_seed": 2022,
+  "validation_selected_mse": 0.09691548432230349,
+  "validation_selected_mae": 0.1934817911411949,
+  "mse_improvement_vs_validation_selected_pct": 4.537268875970716,
+  "mae_improvement_vs_validation_selected_pct": 1.4426092780714723,
+  "member_forecast_diversity_mse": 0.00427226755744724,
+  "model_count": 3,
+  "test_windows": 10460
+}

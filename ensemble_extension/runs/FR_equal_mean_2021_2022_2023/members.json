@@ -1,0 +1,32 @@
+{
+  "rule": "unweighted arithmetic mean; float64 accumulation",
+  "members": [
+    {
+      "seed": 2021,
+      "run_id": "FR_TimeXer_full_s2021_main_dc39d12df8b3",
+      "config_sha256": "dc39d12df8b35e5cbba2fba513d21fdf06b83d916e2ca16a671a61d85dff2ddb",
+      "pred_sha256": "96fcc07c38141f2ee72927427bdbe5e8a0af6147ba58776f9a97a806ac9532a3",
+      "best_checkpoint_sha256": "bf49c7a3dcc269b22a9ad05ea8cd6105c2afb17609c6bff37503f479b4d291b8",
+      "best_val_mse": 0.0699910120132928,
+      "weight": 0.3333333333333333
+    },
+    {
+      "seed": 2022,
+      "run_id": "FR_TimeXer_full_s2022_main_7bf15163e516",
+      "config_sha256": "7bf15163e5164cc5415ebe325e6db624f685dc3d4697cafcd28afdbad084bd3e",
+      "pred_sha256": "f6d453d6281919d84cf6d4b1d65e2b81bc784e1a3b6de25d359b38f91c096017",
+      "best_checkpoint_sha256": "1a8d2cfa58d4922d3327057f31dd39fd1822c30fd9eeabc52b9a36213b4b6c49",
+      "best_val_mse": 0.06782958571715836,
+      "weight": 0.3333333333333333
+    },
+    {
+      "seed": 2023,
+      "run_id": "FR_TimeXer_full_s2023_main_24a888a01039",
+      "config_sha256": "24a888a010396d749e38cfff4b510032b64750b8b5d92b232cf9afc3ccfffadd",
+      "pred_sha256": "c22aca9f15308c10e70c6cd4d85e51109a17e4b28bb8decb3a0a700a469f7d6e",
+      "best_checkpoint_sha256": "f227ab4f43ff2c9ef912fa56b0165a4fbab06a394e18db602f1500e860f964ac",
+      "best_val_mse": 0.06641608857393212,
+      "weight": 0.3333333333333333
+    }
+  ]
+}

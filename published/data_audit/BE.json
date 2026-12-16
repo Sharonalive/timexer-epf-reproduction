@@ -1,0 +1,91 @@
+{
+  "dataset": "BE",
+  "sha256": "93ca5ab6614adef1e93e561d5fd6868588c035ea68a676c9423462113303e8ab",
+  "rows": 52416,
+  "columns_original": [
+    "date",
+    " Generation forecast",
+    " System load forecast",
+    "OT"
+  ],
+  "columns_model": [
+    " Generation forecast",
+    " System load forecast",
+    "OT"
+  ],
+  "dtypes": {
+    "date": "object",
+    " Generation forecast": "float64",
+    " System load forecast": "float64",
+    "OT": "float64"
+  },
+  "start": "2011-01-09 00:00:00",
+  "end": "2016-12-31 23:00:00",
+  "interval_counts_seconds": {
+    "3600.0": 52415
+  },
+  "duplicates": 0,
+  "missing": {
+    "date": 0,
+    " Generation forecast": 0,
+    " System load forecast": 0,
+    "OT": 0
+  },
+  "infinity": 0,
+  "target": "OT",
+  "exogenous_columns": [
+    " Generation forecast",
+    " System load forecast"
+  ],
+  "splits": {
+    "train": {
+      "target_start_row_0based": 0,
+      "target_end_exclusive": 36691,
+      "input_start_row": 0,
+      "windows": 36500,
+      "first_label": "2011-01-16 00:00:00",
+      "last_label": "2015-03-17 18:00:00",
+      "all_window_time_assertions": true
+    },
+    "val": {
+      "target_start_row_0based": 36691,
+      "target_end_exclusive": 41933,
+      "input_start_row": 36523,
+      "windows": 5219,
+      "first_label": "2015-03-17 19:00:00",
+      "last_label": "2015-10-22 04:00:00",
+      "all_window_time_assertions": true
+    },
+    "test": {
+      "target_start_row_0based": 41933,
+      "target_end_exclusive": 52416,
+      "input_start_row": 41765,
+      "windows": 10460,
+      "first_label": "2015-10-22 05:00:00",
+      "last_label": "2016-12-31 23:00:00",
+      "all_window_time_assertions": true
+    }
+  },
+  "train_rows": 36691,
+  "val_rows": 5242,
+  "test_rows": 10483,
+  "scaler_mean": [
+    60778.81017143169,
+    54901.73872339266,
+    46.127760486222776
+  ],
+  "scaler_scale": [
+    10842.222405845747,
+    12540.783130484237,
+    22.520385060767747
+  ],
+  "scaler_fit_rows": [
+    0,
+    36691
+  ],
+  "fixed_plot_sample_ids": [
+    0,
+    5229,
+    10459
+  ]
+}

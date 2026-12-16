@@ -1,0 +1,91 @@
+{
+  "dataset": "NP",
+  "sha256": "0388d98d574f4b56e132a07fa693d392c3bca13bf3b4ef0de53f5049e205f02c",
+  "rows": 52416,
+  "columns_original": [
+    "date",
+    " Grid load forecast",
+    " Wind power forecast",
+    "OT"
+  ],
+  "columns_model": [
+    " Grid load forecast",
+    " Wind power forecast",
+    "OT"
+  ],
+  "dtypes": {
+    "date": "object",
+    " Grid load forecast": "float64",
+    " Wind power forecast": "float64",
+    "OT": "float64"
+  },
+  "start": "2013-01-01 00:00:00",
+  "end": "2018-12-24 23:00:00",
+  "interval_counts_seconds": {
+    "3600.0": 52415
+  },
+  "duplicates": 0,
+  "missing": {
+    "date": 0,
+    " Grid load forecast": 0,
+    " Wind power forecast": 0,
+    "OT": 0
+  },
+  "infinity": 0,
+  "target": "OT",
+  "exogenous_columns": [
+    " Grid load forecast",
+    " Wind power forecast"
+  ],
+  "splits": {
+    "train": {
+      "target_start_row_0based": 0,
+      "target_end_exclusive": 36691,
+      "input_start_row": 0,
+      "windows": 36500,
+      "first_label": "2013-01-08 00:00:00",
+      "last_label": "2017-03-09 18:00:00",
+      "all_window_time_assertions": true
+    },
+    "val": {
+      "target_start_row_0based": 36691,
+      "target_end_exclusive": 41933,
+      "input_start_row": 36523,
+      "windows": 5219,
+      "first_label": "2017-03-09 19:00:00",
+      "last_label": "2017-10-14 04:00:00",
+      "all_window_time_assertions": true
+    },
+    "test": {
+      "target_start_row_0based": 41933,
+      "target_end_exclusive": 52416,
+      "input_start_row": 41765,
+      "windows": 10460,
+      "first_label": "2017-10-14 05:00:00",
+      "last_label": "2018-12-24 23:00:00",
+      "all_window_time_assertions": true
+    }
+  },
+  "train_rows": 36691,
+  "val_rows": 5242,
+  "test_rows": 10483,
+  "scaler_mean": [
+    43985.45843667384,
+    1443.336472159385,
+    29.019059851189663
+  ],
+  "scaler_scale": [
+    8709.18434001562,
+    1114.3223755675688,
+    9.48751561115173
+  ],
+  "scaler_fit_rows": [
+    0,
+    36691
+  ],
+  "fixed_plot_sample_ids": [
+    0,
+    5229,
+    10459
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "unchanged_files": {
+    "scripts/common.py": "71ec8226ad7bfd80e22ff31333ca63a36ce8d80d4687e60e559296db8e7d3320",
+    "scripts/check_environment.py": "19515cbc5ab90fe1af725828bb47fca5ae08b848ee7d0e8c232a86d0bce49ee0",
+    "scripts/audit_data.py": "76d7242b4eaad0ef89dbaa3a9c0e83b2700048996923b80928d4e18a022d2b4b",
+    "scripts/data.py": "ef6541973cc9904b3381f95254de42f2e809e951095c43134c4e5f543f0895d3",
+    "scripts/model_adapter.py": "c0ad16272ded617090a9d6b98ecb0924deba8ae59abd2dea80b4346d3cb159ef",
+    "scripts/protocol_checks.py": "fc9f2cd512daadd5916b06562081a5ebbcf1d9ae4c3b36522c2ec6e0cfc48c00",
+    "scripts/build_configs.py": "7be23a5e21578c8af63a7cb50a2a7a716b62af5187e0f05fb192aca1eebcdc52",
+    "scripts/train.py": "391a45b336b039bc0d0eb8b06919608e8d5975425a556c4eaa9b622252368d0b",
+    "scripts/verify_outputs.py": "3eedb32181d8a559ee65096cbff03757af12b4a7b215ec3312a86814d5a724bd",
+    "scripts/summarize.py": "1fe9da9886d9ec39e8d9e6ff7a48d275e2cee98f495b48fe8f355d26d0a7628f",
+    "scripts/plot_results.py": "273485adbab689fe45535495d0bae9ea387f2609c09fa0c60ba2a994916ed191",
+    "scripts/check_progress.py": "9d38ce058bd7d496511b380038eec22d9d472ff2d2659df1b1a396c983d72da1"
+  },
+  "output_only_changes": [
+    {
+      "file": "scripts/run_queue.py",
+      "original_sha256": "2cea58bcd02000cc96a937c7edee0448dec7700cbb7e4a3f0920a0ad56715af3",
+      "current_sha256": "eb913c9a8ed36fa9edeaabe0c7f71c2bfedb0d4bd41b15f971687dad341603c5",
+      "reason": "Omit experiment-report construction; keep training/evaluation numerical logic unchanged."
+    },
+    {
+      "file": "ensemble_extension/evaluate_equal_mean.py",
+      "original_sha256": "d157835ecb3b8b31b8c59e0cd523e4f5dfe791f95a57ac5b8459aad64336af09",
+      "current_sha256": "924a1457a3a8e449c7774248ae3b386696fbd92b4247d129743bea9288fba17e",
+      "reason": "Omit experiment-report construction; keep training/evaluation numerical logic unchanged."
+    }
+  ],
+  "ensemble_numerical_ast_prefix_preserved": true
+}

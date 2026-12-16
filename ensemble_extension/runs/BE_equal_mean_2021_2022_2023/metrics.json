@@ -1,0 +1,17 @@
+{
+  "dataset": "BE",
+  "mean_single_mse": 0.380600555516057,
+  "ensemble_mse": 0.3776348896866522,
+  "mse_improvement_pct": 0.7792069103482052,
+  "mean_single_mae": 0.24139948534602565,
+  "ensemble_mae": 0.23806546880026744,
+  "mae_improvement_pct": 1.3811199891247417,
+  "validation_selected_seed": 2021,
+  "validation_selected_mse": 0.3792275463304921,
+  "validation_selected_mae": 0.2396247917889596,
+  "mse_improvement_vs_validation_selected_pct": 0.4199738809194824,
+  "mae_improvement_vs_validation_selected_pct": 0.6507352503264654,
+  "member_forecast_diversity_mse": 0.0029656658294048223,
+  "model_count": 3,
+  "test_windows": 10460
+}
