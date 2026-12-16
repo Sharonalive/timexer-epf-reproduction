@@ -1,0 +1,14 @@
+{
+  "verified": {
+    "main": 60,
+    "ablation": 18,
+    "smoke": 4
+  },
+  "expected": {
+    "main": 60,
+    "ablation": 18
+  },
+  "errors": [],
+  "complete": true,
+  "timestamp": "2026-11-28T12:08:31.345495+08:00"
+}

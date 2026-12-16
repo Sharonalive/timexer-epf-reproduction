@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "checks": {
+    "full_equals_official_same_seed_weights_input": true,
+    "four_models_seed_and_output_shape": {
+      "TimeXer": [
+        "7a6e8e8f916c23a721b9100d2bf19712c706204b0603fbe4586623ea6b32e5ca",
+        "7a6e8e8f916c23a721b9100d2bf19712c706204b0603fbe4586623ea6b32e5ca",
+        "5958d0a80227cc12c1290f501ec6e5490b06f5fc1575ee4c09b0a58d01689f05"
+      ],
+      "iTransformer": [
+        "2ba269a7126bb91511923f04130bbc047eb2eb6fc223e795c8a7d8df302e620b",
+        "2ba269a7126bb91511923f04130bbc047eb2eb6fc223e795c8a7d8df302e620b",
+        "abb6c34ea673d0ae21f1deed3f82c63f4554e0cf24d5ac3848e5db935c57b0a7"
+      ],
+      "PatchTST": [
+        "9591b67f362bae050656b6955f5628f2deb109361ba1943dace2d69e1b5d88e3",
+        "9591b67f362bae050656b6955f5628f2deb109361ba1943dace2d69e1b5d88e3",
+        "0005a6bc598993f5e66722f41437842edb3da7cd76b50cc9d0e52ffed5a5d7a9"
+      ],
+      "DLinear": [
+        "0b0fe38d524e2f40b46e68c6909bc5081550faaee7aceb6246791a161651927e",
+        "0b0fe38d524e2f40b46e68c6909bc5081550faaee7aceb6246791a161651927e",
+        "d36a27c2f2d1aac20ccd5904cf1126391e6ac5c4fe3df0928c5e2d4913d16b49"
+      ]
+    },
+    "zero_exogenous_target_labels_time_unchanged_overlap_fixed_embedding_verified": true,
+    "random_exogenous_target_labels_time_unchanged_overlap_fixed_embedding_verified": true,
+    "add_fusion_removed_cross_attention_parameters": 3151872,
+    "checkpoint_rng_optimizer_next_update_exact": true
+  },
+  "timestamp": "2026-11-28T00:05:47.010969+08:00",
+  "pipeline_sha256": "b9bf9205d4ac922665f1ae262483461ea89ff30acc03ab51b722b9d81c11ccf3"
+}

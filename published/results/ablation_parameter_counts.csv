@@ -1,0 +1,3 @@
+dataset,full_parameters,add_fusion_parameters,removed_cross_attention_parameters,measurement
+NP,8087576,4935704,3151872,static CPU model construction; not training result
+BE,5457944,3356696,2101248,static CPU model construction; not training result

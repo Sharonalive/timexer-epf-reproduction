@@ -1,0 +1,17 @@
+START BE_DLinear_full_s2022_main_c0c8112d73f3 windows 36500 params 8112
+epoch 1 batch 1000 / 2282 seconds 2.3
+epoch 1 batch 2000 / 2282 seconds 4.7
+{"epoch": 1, "train_mse": 0.7082883678495068, "val_mse": 1.001884627358879, "lr": 0.0001, "epoch_wall_s": 5.7588293, "best_epoch": 1}
+epoch 2 batch 1000 / 2282 seconds 2.4
+epoch 2 batch 2000 / 2282 seconds 4.8
+{"epoch": 2, "train_mse": 0.6907613546946277, "val_mse": 0.9930936477565209, "lr": 0.0001, "epoch_wall_s": 5.8356525999999995, "best_epoch": 2}
+epoch 3 batch 1000 / 2282 seconds 2.4
+epoch 3 batch 2000 / 2282 seconds 5.2
+{"epoch": 3, "train_mse": 0.6864027892841051, "val_mse": 0.9960021355225609, "lr": 5e-05, "epoch_wall_s": 6.3841179, "best_epoch": 2}
+epoch 4 batch 1000 / 2282 seconds 2.8
+epoch 4 batch 2000 / 2282 seconds 5.6
+{"epoch": 4, "train_mse": 0.6845849611710195, "val_mse": 0.9934965401750587, "lr": 2.5e-05, "epoch_wall_s": 6.788034700000001, "best_epoch": 2}
+epoch 5 batch 1000 / 2282 seconds 2.7
+epoch 5 batch 2000 / 2282 seconds 5.5
+{"epoch": 5, "train_mse": 0.6835313013971669, "val_mse": 0.994041890396082, "lr": 1.25e-05, "epoch_wall_s": 6.6996769, "best_epoch": 2}
+VERIFIED_SUCCESS {"run_id": "BE_DLinear_full_s2022_main_c0c8112d73f3", "dataset": "BE", "model": "DLinear", "variant": "full", "suite": "main", "seed": 2022, "profile": "original", "status": "success", "config_sha256": "c0c8112d73f3701cf8599383e804c1cb1ab5d67a61fca4cefdf2314b9dd77e57", "mse": 0.4596745483866179, "mae": 0.3165198693197342, "best_epoch": 2, "best_val_mse": 0.9930936477565209, "epochs_completed": 5, "train_wall_s": 31.493786599999996, "test_wall_s": 0.8670840999999996, "inference_seconds_per_sample": 8.289522944550665e-05, "timing": "3 warmup batches; synchronized; includes dataloader and host transfer, excludes loading/plotting", "peak_allocated_bytes": 67546112, "peak_reserved_bytes": 69206016, "parameter_count": 8112, "initialization_sha256": "d36a27c2f2d1aac20ccd5904cf1126391e6ac5c4fe3df0928c5e2d4913d16b49", "actual_batch": 16, "effective_batch": 16, "amp": false, "device": "NVIDIA GeForce RTX 3060 Laptop GPU", "test_samples": 10460, "error": "", "finished_at": "2026-11-28T02:48:22.628897+08:00"}

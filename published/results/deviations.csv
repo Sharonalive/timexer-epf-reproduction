@@ -1,0 +1,12 @@
+item,detail,scope
+随机种子,附件固定三个 seed 2021/2022/2023；原文报告五次重复,所有正式运行
+基线配置,附件预设课程对比配置，不声称原论文最终基线超参,iTransformer/PatchTST/DLinear
+Add-Fusion,本复现定义：每层外部六 token 的均值相加；移除 cross-attention 参数,补充实验
+Python,复用现有 Python 3.9.21 CUDA 环境构建 venv；未另装建议的 3.10,已验证兼容
+依赖,torch 2.0.1+cu118 替代 2.0.0；scipy 1.13.1、matplotlib 3.9.4；详见锁文件,不改变四模型结构
+硬件,RTX3060 Laptop 6GB 替代论文 RTX4090 24GB,本机实测
+训练入口,独立入口修复训练种子，延迟按模型导入，无关 Reformer/M4/sktime 延迟导入,source_diff.patch
+验证口径,验证不 shuffle；全部目标元素加权平均替代批均值；只用验证选模，训练期间不访问测试,所有模型一致
+确定性,确定性算子，关闭 cuDNN benchmark 与 TF32；同环境相同seed初始化/输出已测试,不保证跨版本跨硬件逐位相同
+资源配置,保留官方 TimeXer 512 维及各市场层数/批量，FP32，无 AMP，无梯度累积,如后续改变须另设 profile
+FR 日期元数据,固定官方 FR.csv 实际为 2011-01-09 至 2016-12-31；论文 A.1 描述为 2012-01-09 至 2017-12-31,保留官方 CSV，不平移日期；限制与原文的日历信息可比性
